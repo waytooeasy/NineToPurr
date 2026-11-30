@@ -1,32 +1,33 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "sample": [
-    "Mx2mmPIxv-4",
-    "j2ZtTZ9mv0I",
-    "4FSy_BHg5QU",
+    "9iZQQfZPPSE",
     "rgeu73E-4e0",
-    "friwdO_FIb0",
-    "5N7nuluTjg0",
-    "R8qkdlb-CFA",
-    "kVk_Nwca6Wk"
+    "Cv6PMq0y74Q",
+    "j2ZtTZ9mv0I",
+    "5IVAMzC83gw",
+    "U2YoAKjWvRQ",
+    "Mx2mmPIxv-4",
+    "zoFF3fnk-DQ"
   ],
-  "seen": 7,
+  "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
     "highlight": "#FF0000",
     "outline": "#000000",
-    "words": 2,
+    "words": 3,
     "position": "middle",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
       "#FF0000",
+      "#00FF00",
       "#FFFF00",
-      "#00FF00"
+      "#00FFFF"
     ]
   },
   "layout": "stack",
-  "notes": "Captions mostly bold uppercase with black outline; colour emphasis changes per clip, white base text common."
+  "notes": "Captions appear in varied positions; stacked split-screen layouts dominate, with bold uppercase text and colored emphasis words."
 }

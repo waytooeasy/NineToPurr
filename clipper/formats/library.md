@@ -1,44 +1,33 @@
-# Format Library (updated 2026-11-27)
+# Format Library (updated 2026-11-30)
 
-## Title rules
-- Short, one idea, under ~60 chars, 1-2 emoji at the end (💀 😭 💔 🔥 👀).
-- Name the streamer (Speed, Kai, CaseOh) in the title.
-- Quotes around the hook word ("leaked") only when the clip actually matches.
-- No misleading claims.
+Metadata-derived patterns only. Build original edits; never copy or re-upload competitor videos.
 
-## Hook templates
-1. `{S}'s {event} went horribly wrong 💔` (fail/disaster, top vph)
-2. `{S} watches NEW "{thing}" 💀🚀` (series continuation, "NEW" tag)
-3. `{S} vs {famous rival/record holder} 👀🔥` (race or challenge)
-4. `{S} trusted the WRONG {thing} 😭💀` / `{S} got a free {X}... but there's a catch`
-5. `{S} got humbled on {hot game} 😭` (also: `{S} finds out he got nerfed on {game} 🤣`)
+## Title formulas (VPH from top 20)
+1. **Underdog tragedy arc:** "They laughed at {X}'s {dream}… {outcome} 💔" (143k)
+2. **Leaked/reveal reaction:** "{S} reacts to 'leaked' {thing} 💀🚀" (60k). Only use if true.
+3. **Versus/challenge:** "{S} vs {fastest woman alive / pro} 👀🔥" (40k)
+4. **Wholesome-to-fail:** "{S}'s {holiday} went horribly wrong 💔" (51k)
+5. **Challenge reveal:** "{S} reveals his insane {year} challenge 😲" (71k)
+6. **Comparison brag:** "Bro is faster than {athlete} now 🥶 #{streamer}" (49k)
+7. **Awe reaction:** "{N}m in {N}.{N} seconds is just CRAZY 💀🔥" (88k)
 
-## Also proven
-- `{S} came back... but his {crew/friends} didn't 💔` (CaseOh-type returns)
-- `I {beat/raced} {big thing}!` (first-person Speed moments)
-- `{S} was left speechless after {game ending} 💔`
-- Relationship/drama gag: `{S}'s relationship with {character} is over 💀`
+## Style rules
+- Length: 30 to 45s is the sweet spot. 46 to 60s is fine for race or sport clips. Under 15s only for punchy Kai-style gags.
+- Titles are short, end with 1 to 2 emojis (💔 💀 🔥 😳), and use "…" before the payoff.
+- Serialize: use recurring characters or storylines and number or link parts so viewers return.
+- Add the streamer hashtag on sports or comedy clips (#ishowspeed).
+- Open with the payoff or the question in the first 2s.
 
-## Length
-- Sweet spot: 20-40s for challenge/race/story clips.
-- <=15s works for single-punchline reactions (Kai).
-- Avoid >60s.
+## Topics working now
+- IShowSpeed: Jupiter footage, sprint and sports crossovers
+- Kai Cenat: holiday fails, 2027 challenge, GTA VI reactions
+- CaseOh: crew or emotional angles (crowded, so differentiate)
 
-## Series angle
-- When a storyline runs (Jupiter footage, GTA VI), post several angles over 1-2 days: react, watch NEW, won't talk about it, aftermath.
+## Post windows (UTC / Asuncion)
+- 00:00-01:00 / 21:00-22:00
+- 20:00-21:00 / 17:00-18:00
+- 14:00 / 11:00
+- Avoid 07, 11 and 15 UTC.
 
-## Timing
-- Post 19:00-21:00 UTC (16:00-18:00 Asuncion) first.
-- Second slot 10:00 UTC (07:00 Asuncion).
-- Third slot 06:00 UTC (03:00 Asuncion).
-- Avoid 03:00-05:00 UTC.
-
-## Topics now
-- GTA VI reactions.
-- Speed races and challenges.
-- Holiday fails (Thanksgiving).
-- Jupiter footage series.
-
-## Sourcing
-- Use competitors for title and format ideas only.
-- Cut clips from our own sources; never download or re-upload others' videos.
+## Watchlist
+Add xQc, loltyler1, NickEh30. Test Jynxzi. Boost Kai Cenat supply.
