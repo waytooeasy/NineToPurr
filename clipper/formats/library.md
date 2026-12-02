@@ -1,33 +1,32 @@
-# Format Library (updated 2026-11-30)
+# Format Library (updated 2026-12-02)
 
-Metadata-derived patterns only. Build original edits; never copy or re-upload competitor videos.
+Rule: patterns only. Use our own clips. Never copy or re-upload competitor videos or titles verbatim.
 
-## Title formulas (VPH from top 20)
-1. **Underdog tragedy arc:** "They laughed at {X}'s {dream}… {outcome} 💔" (143k)
-2. **Leaked/reveal reaction:** "{S} reacts to 'leaked' {thing} 💀🚀" (60k). Only use if true.
-3. **Versus/challenge:** "{S} vs {fastest woman alive / pro} 👀🔥" (40k)
-4. **Wholesome-to-fail:** "{S}'s {holiday} went horribly wrong 💔" (51k)
-5. **Challenge reveal:** "{S} reveals his insane {year} challenge 😲" (71k)
-6. **Comparison brag:** "Bro is faster than {athlete} now 🥶 #{streamer}" (49k)
-7. **Awe reaction:** "{N}m in {N}.{N} seconds is just CRAZY 💀🔥" (88k)
+## Title patterns (ranked by VPH evidence)
+1. **Underdog payoff**: "They laughed at {S}… until {payoff} 🚀🥹". Best VPH seen (154k).
+2. **Parody reaction**: "{S} reacts to \"leaked\" {thing} 💀". 25-50k VPH, and a follow-up ("watches NEW…") works too.
+3. **Announcement**: "{S} reveals his insane {year} challenge 😲". 44k VPH at 17s.
+4. **Matchup/comparison**: "Bro is faster than {rival} now 🥶" or "{S} vs {rival} 👀🔥". 35-43k VPH.
+5. **Mishap**: "{S}'s {event} went horribly wrong 💔". 41k VPH at 13s.
+6. **Quote hook**: a funny line in quotes plus 😭😭 (33k VPH).
+7. **Serial arc**: recurring-character storyline with a new Part-N within 24h. Emotional 💔 payoffs worked for GoofyRecaps. Only use it when our clips actually support the story. No fake death or tragedy claims about real people.
 
-## Style rules
-- Length: 30 to 45s is the sweet spot. 46 to 60s is fine for race or sport clips. Under 15s only for punchy Kai-style gags.
-- Titles are short, end with 1 to 2 emojis (💔 💀 🔥 😳), and use "…" before the payoff.
-- Serialize: use recurring characters or storylines and number or link parts so viewers return.
-- Add the streamer hashtag on sports or comedy clips (#ishowspeed).
-- Open with the payoff or the question in the first 2s.
+## Style
+- Short title with a lowercase feel. One "…" for a beat. 1-2 emojis at the end (🥹💔💀😭😲).
+- Optional #streamername tag in title (14-43k VPH seen on Nexxo).
+- Open on the payoff or reaction in the first 1-2s. No intro.
 
-## Topics working now
-- IShowSpeed: Jupiter footage, sprint and sports crossovers
-- Kai Cenat: holiday fails, 2027 challenge, GTA VI reactions
-- CaseOh: crew or emotional angles (crowded, so differentiate)
+## Length
+- Target 20-40s. Best avg VPH was 16-30s (61k, small sample). 31-45s is solid (37k).
+- 13-17s works for pure announcements or mishaps. 46-60s underperforms (27k).
 
-## Post windows (UTC / Asuncion)
-- 00:00-01:00 / 21:00-22:00
-- 20:00-21:00 / 17:00-18:00
-- 14:00 / 11:00
-- Avoid 07, 11 and 15 UTC.
+## Post windows
+- Primary: 23:00-04:00 UTC (20:00-01:00 America/Asuncion).
+- Secondary: 18:00-21:00 UTC (15:00-18:00 Asuncion).
+- Avoid 11:00 UTC. Most hours have only n=1, so re-check next report.
 
-## Watchlist
-Add xQc, loltyler1, NickEh30. Test Jynxzi. Boost Kai Cenat supply.
+## Streamer notes
+- **IShowSpeed**: crowded (5 clippers). Lead with matchup, parody and reaction angles.
+- **Kai Cenat**: low competition, best avg VPH. Short announcement and mishap clips. Test slot.
+- **CaseOh**: low VPH. Story and emotional angles only.
+- `yourrage` tag: one channel only, watch.

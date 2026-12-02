@@ -1,11 +1,12 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "sample": 40,
-  "title_share": 0.052,
+  "title_share": 0.092,
   "title_tags": 1,
   "generic": [
     "#edit",
-    "#viral"
+    "#viral",
+    "#race"
   ],
   "streamers": {
     "CaseOh": "#caseoh",
@@ -13,9 +14,9 @@
     "Kai Cenat": "#kaicenat"
   },
   "keywords": [
+    "kai live",
     "funny",
     "gaming",
-    "kai live",
     "case",
     "streamer",
     "horror",

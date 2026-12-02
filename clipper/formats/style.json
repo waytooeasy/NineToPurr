@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "sample": [
+    "_Yfc-PjzbUA",
     "9iZQQfZPPSE",
-    "rgeu73E-4e0",
-    "Cv6PMq0y74Q",
+    "4SMIx0XUFx8",
+    "pjRm7QIW9rk",
     "j2ZtTZ9mv0I",
-    "5IVAMzC83gw",
-    "U2YoAKjWvRQ",
-    "Mx2mmPIxv-4",
-    "zoFF3fnk-DQ"
+    "Cv6PMq0y74Q",
+    "8PPltNuAP94",
+    "Mx2mmPIxv-4"
   ],
   "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF0000",
+    "highlight": "#FFFF00",
     "outline": "#000000",
     "words": 3,
     "position": "middle",
@@ -22,12 +22,11 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF0000",
-      "#00FF00",
       "#FFFF00",
+      "#00FF00",
       "#00FFFF"
     ]
   },
   "layout": "stack",
-  "notes": "Captions appear in varied positions; stacked split-screen layouts dominate, with bold uppercase text and colored emphasis words."
+  "notes": "Two-panel stacked layout; captions shown as bold uppercase text with yellow, green, or cyan emphasis."
 }
