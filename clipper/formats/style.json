@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sample": [
+    "J8tbTxD80Hk",
     "_Yfc-PjzbUA",
     "9iZQQfZPPSE",
     "4SMIx0XUFx8",
+    "P-oQUT-n6Cg",
+    "Mx2mmPIxv-4",
     "pjRm7QIW9rk",
-    "j2ZtTZ9mv0I",
-    "Cv6PMq0y74Q",
-    "8PPltNuAP94",
-    "Mx2mmPIxv-4"
+    "LN0jwhFDWqk"
   ],
   "seen": 9,
   "caption": {
@@ -24,9 +24,10 @@
     "highlights": [
       "#FFFF00",
       "#00FF00",
-      "#00FFFF"
+      "#00FFFF",
+      "#FF00FF"
     ]
   },
   "layout": "stack",
-  "notes": "Two-panel stacked layout; captions shown as bold uppercase text with yellow, green, or cyan emphasis."
+  "notes": "Bold uppercase white captions; emphasised words in yellow, green, cyan or magenta; mostly sans-serif with dark outline."
 }
