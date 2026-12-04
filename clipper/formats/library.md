@@ -1,37 +1,35 @@
-# Format Library (updated 2026-12-03)
-Metadata-derived patterns only. Build from our own clips, with original edits and titles. Never download or re-upload competitor videos.
+# Format Library (updated 2026-12-04)
+Use only our own sourced clips and our own edits. Competitor data is for patterns only.
 
-## 1. Underdog / loyalty payoff (top format, 60-100k VPH)
-- Length: 16-30s. Open on the emotional beat in the first 2s.
-- Title: `{S} never gave up on {person} 🥹❤️` or `They laughed at {S}… until {payoff} 🚀`
-- Emojis: 🥹 ❤️ 🚀 💔. Use one or two, at the end.
-- Rule: the clip must really show the payoff. No invented tragedy or false claims about real people.
+## Length
+- Target 20–45s. 31–45s and 16–30s both average about 31k vph; 46–60s drops to about 18k.
+- Hook in the first 2s. Loop the ending if possible.
 
-## 2. Versus / challenge reaction (30-36k VPH)
-- Length: 40-55s works here, with a clear result at the end.
-- Title: `{S} vs {unexpected opponent} 👀🔥` or `Bro is faster than {athlete} now 🥶`
-- Add #{streamer} on the longer ones.
+## Title/hook templates (ranked by evidence)
+1. Underdog arc: "They laughed at {S}… until {payoff} 🥹" (57k vph)
+2. Loyalty/emotion: "{S} never gave up on {person} 🥹❤️" (51k)
+3. Quote title: "\"{verbatim funny line}\" ~ {S} 🗣️🗣️" (43k)
+4. Reaction: "Bro {unexpected thing} 😭😭" (28–33k)
+5. Reveal: "{S} reveals his insane {N} challenge 😲" (26k)
+- Backups:
+  - Villain origin: "This is how {X} became a villain 💔" (37k)
+  - Comparison: "Bro is faster than {Y} now 🥶 #{S}" (23k)
+  - Believer: "{S} believed in them when nobody else did 🥹❤️" (19k)
 
-## 3. Reveal / announcement (33k VPH)
-- Length: 13-20s, one beat.
-- Title: `{S} reveals his insane {year} {challenge} 😲`
+## Style notes
+- Emoji at the end, 1–2 max. 🥹💔❤️ for emotional clips, 😭😲🥶 for funny or shock clips.
+- Ellipsis (…) before the payoff or twist.
+- Serialize: a recurring arc across several Shorts keeps viewers coming back (the top 4 videos are installments of one series). Build our own arc around our streamers.
+- Add a #streamer tag on comparison and reaction clips.
 
-## 4. Went-wrong / fail (35k VPH)
-- Length: ~15s.
-- Title: `{S}'s {event/holiday} went horribly wrong 💔`
+## Streamer priority
+IShowSpeed (volume leader), CaseOh (hottest in 24h, few clippers), Kai Cenat (top Twitch ranking, few clippers). Test slot: YourRage.
 
-## 5. Quote / meme line (26-37k VPH)
-- Title: `"{funny quote}" 😭😭` or `"{quote}" ~ {S} 🗣🗣`
-- Length: 25-45s, with the quote as the hook line.
+## Post windows (UTC / Asuncion, low confidence)
+- 23:00–02:00 / 20:00–23:00
+- 09:00–11:00 / 06:00–08:00
+- 19:00–20:00 / 16:00–17:00
+- Avoid 14:00 and 00:00 UTC until retested.
 
-## Defaults
-- Aim for 16-30s. Go longer only if the payoff needs it (avg VPH drops past 30s).
-- Post windows: 23:00-02:00 UTC (20:00-23:00 Asuncion) first, then 18:00-21:00 UTC (15:00-18:00 Asuncion). 09:00 UTC is an unproven test slot.
-- Lowercase-casual titles with 1-2 emojis. Don't pad titles.
-
-## Streamer priorities
-IShowSpeed (high volume, crowded), Kai Cenat (best avg VPH, few clippers), CaseOh (test slot).
-
-## Retired / ignore
-- "yourrage" tag: single channel, no signal.
-- Character-specific "Mateo" series: another channel's IP, don't mimic.
+## Rules
+- Never download or re-upload competitor videos. Metadata only.
