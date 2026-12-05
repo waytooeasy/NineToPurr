@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sample": [
-    "_Yfc-PjzbUA",
-    "9iZQQfZPPSE",
-    "467IazNPu4g",
-    "J8tbTxD80Hk",
-    "nI2CJFjcqyY",
     "Q71LEt0t9G4",
-    "4SMIx0XUFx8",
+    "RKcq4G6iW8w",
+    "_Yfc-PjzbUA",
+    "467IazNPu4g",
+    "nI2CJFjcqyY",
+    "J8tbTxD80Hk",
+    "3iylgwPApr0",
     "LN0jwhFDWqk"
   ],
-  "seen": 8,
+  "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FFFF00",
+    "highlight": "#FFE600",
     "outline": "#000000",
     "words": 3,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FFFF00",
-      "#00FF00",
-      "#FF0000",
-      "#FF00FF"
+      "#FF2A8A",
+      "#FFE600",
+      "#E0202A",
+      "#B7FF00"
     ]
   },
   "layout": "stack",
-  "notes": "Uppercase bold sans captions with black outline; emphasis word in yellow, green, red, or magenta."
+  "notes": "Top panel streamer, bottom panel clip; captions sit at the seam, bold uppercase with coloured emphasis words."
 }

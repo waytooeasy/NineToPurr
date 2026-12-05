@@ -1,35 +1,30 @@
-# Format Library (updated 2026-12-04)
-Use only our own sourced clips and our own edits. Competitor data is for patterns only.
+# Format Library (updated 2026-12-05)
+Copy structure only. Use original clips and wording, and never re-upload competitor videos.
+
+## Title/hook formats (ranked by recent vph)
+1. **Villain/redemption arc**: "This Is How {X} Became a Villain 💔" (top at 117k vph). Variant: "{X} Had Every Right to Become a Villain 💔" (27k).
+2. **Underdog**: "They Said {S} Would Never Make It… 🥹🔥" / "They Laughed at {S}… Until His Dream Came True 🚀🥹" (45k).
+3. **Loyalty/friendship**: "{S} Never Gave Up on {Y} 🥹❤️", "{Y} Was Always There for {S}", "{S} Believed in Them When Nobody Else Did" (25k-38k).
+4. **Moral/inspiration**: "Best Example of {virtue} FR ❤️‍🩹" (87k).
+5. **Funny one-liner/quote**: “{quote}” ~ {S} 🗣🗣, or "Bro {absurd action} 😭😭" (23k-41k).
+6. **Reveal/OP**: "{S} Reveals His Insane {N} Challenge 😲" (23k). Weaker: "{S} Finds the Most OP AI!" (10k).
+
+## Style rules
+- Put 1-2 emotive emojis at the end: 💔, 🥹❤️ or 😭😭. Use ❤️‍🩹 for the inspirational format.
+- Tell the clip as a mini-story: setup, turn, payoff. Make the title the setup.
+- Series storylines (e.g. Speed/Mateo) repeat well. Do follow-ups.
+- Skip the #streamer hashtag in titles unless needed. It is not clearly helping.
 
 ## Length
-- Target 20–45s. 31–45s and 16–30s both average about 31k vph; 46–60s drops to about 18k.
-- Hook in the first 2s. Loop the ending if possible.
+- Target 25-45s. 31-45s is the best bucket (48k avg vph), and 46-60s is next.
+- Avoid under 15s and over 60s (weak in the sample).
 
-## Title/hook templates (ranked by evidence)
-1. Underdog arc: "They laughed at {S}… until {payoff} 🥹" (57k vph)
-2. Loyalty/emotion: "{S} never gave up on {person} 🥹❤️" (51k)
-3. Quote title: "\"{verbatim funny line}\" ~ {S} 🗣️🗣️" (43k)
-4. Reaction: "Bro {unexpected thing} 😭😭" (28–33k)
-5. Reveal: "{S} reveals his insane {N} challenge 😲" (26k)
-- Backups:
-  - Villain origin: "This is how {X} became a villain 💔" (37k)
-  - Comparison: "Bro is faster than {Y} now 🥶 #{S}" (23k)
-  - Believer: "{S} believed in them when nobody else did 🥹❤️" (19k)
+## Posting windows
+- Primary: 10:00-11:59 UTC (07:00-08:59 Asuncion).
+- Secondary: 23:00 UTC (20:00 Asuncion) and 19:00 UTC (16:00 Asuncion).
+- Small sample, so keep testing.
 
-## Style notes
-- Emoji at the end, 1–2 max. 🥹💔❤️ for emotional clips, 😭😲🥶 for funny or shock clips.
-- Ellipsis (…) before the payoff or twist.
-- Serialize: a recurring arc across several Shorts keeps viewers coming back (the top 4 videos are installments of one series). Build our own arc around our streamers.
-- Add a #streamer tag on comparison and reaction clips.
-
-## Streamer priority
-IShowSpeed (volume leader), CaseOh (hottest in 24h, few clippers), Kai Cenat (top Twitch ranking, few clippers). Test slot: YourRage.
-
-## Post windows (UTC / Asuncion, low confidence)
-- 23:00–02:00 / 20:00–23:00
-- 09:00–11:00 / 06:00–08:00
-- 19:00–20:00 / 16:00–17:00
-- Avoid 14:00 and 00:00 UTC until retested.
-
-## Rules
-- Never download or re-upload competitor videos. Metadata only.
+## Streamer slots
+- Core: IShowSpeed, CaseOh (hot in the last 24h), Kai Cenat.
+- Test next: Caedrel, Clix. Then Loeya, Lacy, Ludwig.
+- Watch: #yourrage (single channel, not yet a trend).
