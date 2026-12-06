@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sample": [
     "Q71LEt0t9G4",
+    "cMgZjHlKZ2w",
     "RKcq4G6iW8w",
+    "nI2CJFjcqyY",
     "_Yfc-PjzbUA",
     "467IazNPu4g",
-    "nI2CJFjcqyY",
     "J8tbTxD80Hk",
-    "3iylgwPApr0",
     "LN0jwhFDWqk"
   ],
   "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FFE600",
+    "highlight": "#FF2A8A",
     "outline": "#000000",
     "words": 3,
     "position": "middle",
@@ -24,10 +24,10 @@
     "highlights": [
       "#FF2A8A",
       "#FFE600",
-      "#E0202A",
-      "#B7FF00"
+      "#E5141C",
+      "#B5FF00"
     ]
   },
   "layout": "stack",
-  "notes": "Top panel streamer, bottom panel clip; captions sit at the seam, bold uppercase with coloured emphasis words."
+  "notes": "Bold uppercase white captions; accent words in magenta, yellow, red, or lime. Dark shadow outline."
 }

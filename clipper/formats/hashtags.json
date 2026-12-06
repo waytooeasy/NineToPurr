@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sample": 40,
-  "title_share": 0.09,
+  "title_share": 0.042,
   "title_tags": 1,
   "generic": [
     "#edit",
-    "#race",
     "#wholesome",
-    "#backflip"
+    "#viral"
   ],
   "streamers": {
+    "CaseOh": "#caseoh",
     "IShowSpeed": "#ishowspeed",
     "Kai Cenat": "#kaicenat"
   },
   "keywords": [
+    "case",
     "funny",
     "gaming",
-    "kai live",
-    "case",
     "streamer",
     "horror",
     "horror gaming",
-    "jumpscare"
+    "jumpscare",
+    "scary"
   ]
 }
