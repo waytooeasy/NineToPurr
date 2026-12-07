@@ -1,30 +1,40 @@
-# Format Library (updated 2026-12-06)
+# Format Library (updated 2026-12-07)
 
-## Title/hook templates (copy and fill)
-1. `{S} Never Gave Up on {Person} 🥹❤️` (underdog loyalty, 30k vph)
-2. `They Laughed at {S}… Until {payoff} 🚀🥹` (38k vph)
-3. `This Is How {Person} Became a {Role} 💔` (origin story, 80k vph)
-4. `"{Funny quote}" ~ {S} 🗣️🗣️` (41k vph)
-5. `Bro {did the unexpected} 😭😭` (reaction, 23k vph)
+Rules: metadata-derived structures only. Original edit and commentary, never a re-upload of a competitor video.
 
-## Structure
-- Length: 20-45s. 31-45s is best on average. Avoid <=15s.
-- Open on the emotional or funny peak in the first 2s, with a caption matching the title.
-- Story clips: setup, doubt or struggle, payoff.
-- Funny clips: a short quote or reaction, trimmed tight, 20-25s.
-- Emojis: 💔 🥹 ❤️ for emotional clips, 😭😭 for funny ones. Keep 1-2 at the end of the title.
+## Title formats (ranked by evidence)
+1. **Named-person event:** `{S} reunited with {person} in {place}` (strongest for Speed, 144–151k vph)
+2. **Origin/villain story:** `This is how {person} became a villain 💔` (55k)
+3. **Quote hook:** `“{quote}” ~ {S} 🗣️🗣️` (39k)
+4. **Underdog:** `They said {S} would never make it… 🥹🔥` (38k)
+5. **Loyalty:** `{S} never gave up on {person} 🥹❤️` / `{person} was always there for {S} 🥹❤️` (15–24k)
+6. **Casual reaction:** `Bro {did thing} 😭😭`, `it's crazy how quick he learned that 💀🙏` (15–21k)
+7. **Trailer/event announce** (only for big streamer drops): `{Event} | Official Trailer` (30–79k)
 
-## Post windows
-- Primary: 10:00-11:59 UTC (07:00-08:59 Asuncion).
-- Secondary: 19:00 UTC (16:00) and 23:00 UTC (20:00).
-- Avoid 14-17 UTC and 01 UTC.
+## Style
+- Emojis go at the end: 🥹 💔 ❤️ 😭 💀 🔥. Use 1–2 per title.
+- Name a specific side character or person. Named characters recur across recap titles.
+- Short, plain wording. Use caps only for big event titles.
+
+## Length
+- Aim for 20–40s (16–30s avg 71k vph, 31–45s avg 56k vph). Under 15s did best, but it was one video, so treat it as untested.
+- Over 60s is weakest (37k avg), so trim.
+
+## Timing (UTC / Asuncion UTC-3)
+- 17:00 / 14:00 is the best window.
+- 09:00–11:00 / 06:00–08:00 is the steady recap window.
+- 04:00–07:00 / 01:00–04:00 is for live China-trip moments only.
+- Sample sizes are small. Keep testing.
 
 ## Streamer priority
-Kai Cenat > CaseOh > IShowSpeed. Test one slot each for Ludwig and Tfue.
+1. IShowSpeed: China trip, time-limited, move fast.
+2. Kai Cenat: promote from test slot.
+3. CaseOh: steady, lower ceiling.
+- Watch only: Jynxzi, tag `yourrage` (one channel so far).
 
-## Tags to watch (single-channel, unproven)
-#yourrage, #ishowspeedclips, #gta6, #speedy
+## Still working
+- Underdog and loyalty recaps with a named character.
+- Quote-as-title reaction clips.
 
-## Rules
-- Metadata and pattern inspiration only. Never download or re-upload competitor videos.
-- Data is thin, so re-check these findings next report.
+## Retire / avoid
+- Nothing yet (library was empty). Review after 3 more days of data.

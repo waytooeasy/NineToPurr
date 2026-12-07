@@ -1,33 +1,31 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sample": [
+    "FzjBQf1cVpI",
+    "x3Jk_9YxcGA",
+    "5g2jr3-O-vY",
+    "yNv4HWPNQPw",
+    "SlLnfqcIc7c",
     "Q71LEt0t9G4",
     "cMgZjHlKZ2w",
-    "RKcq4G6iW8w",
-    "nI2CJFjcqyY",
-    "_Yfc-PjzbUA",
-    "467IazNPu4g",
-    "J8tbTxD80Hk",
-    "LN0jwhFDWqk"
+    "nI2CJFjcqyY"
   ],
-  "seen": 9,
+  "seen": 3,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF2A8A",
+    "highlight": "#FFFF00",
     "outline": "#000000",
-    "words": 3,
-    "position": "middle",
+    "words": 2,
+    "position": "lower",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF2A8A",
-      "#FFE600",
-      "#E5141C",
-      "#B5FF00"
+      "#FFFF00",
+      "#FF00FF"
     ]
   },
-  "layout": "stack",
-  "notes": "Bold uppercase white captions; accent words in magenta, yellow, red, or lime. Dark shadow outline."
+  "layout": "fullbleed",
+  "notes": "Captions are heavy bold with thick black outlines; emphasis uses yellow boxes and a magenta word."
 }
