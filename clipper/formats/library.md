@@ -1,35 +1,38 @@
-# Format Library (updated 2026-12-08)
-Copy structures, not footage. Replace {S} with the streamer name.
+# Format Library (updated 2026-12-10)
 
-## Title hooks (ranked by evidence)
-1. **Reunion/event**: "{S} reunited with {person} in {place} ❤️‍🩹" (95k-100k vph)
-2. **Underdog**: "They said {S} would never make it… 🥹🔥" (34k vph, 4.5M views)
-3. **Versus**: "{S} vs {object}!" (221k vph, own channel)
-4. **Mention/cameo**: "{S} gets mentioned at {event} 🤣" (134k vph)
-5. **Absurd reaction**: "Bro has a {thing} inside 😭😭" (23k vph)
+## Rules
+- Aim for 15-30s. Up to 15s is best, 31-45s is acceptable, and over 45s only for strong story clips.
+- Open on the payoff or the reaction in the first second. Keep the title short, with 1-2 emojis at the end.
+- Use our own source clips and edits only.
 
-## Also working
-- Emotional recap: "{Name} was his first hero 💔🚀" and "{S} never gave up on {Name} 🥹❤️" (22k-25k vph)
-- Quote title: "“{Quote}” ~ {S} 🗣🗣" (37k vph)
-- Villain/origin arc: "This is how {X} became a villain 💔" (45k vph)
-- Praise/learn: "it's crazy how QUICK he learned that 💀🙏" (17k vph)
+## Title/hook templates
+1. `{S} reunited with {person} in {place} ❤️‍🩹` (emotional, travel/IRL)
+2. `{S} vs {weird object}!` (absurd challenge)
+3. `{S} gets mentioned at {big event} 🤣` (cameo or callout)
+4. `They said {S} would never make it… 🥹🔥` (underdog)
+5. `This is how {person} became a villain 💔` (story recap)
 
-## Specs
-- Length: 16-30s default. Test 15s or less as an experiment, since there is only one sample.
-- Avoid over 45s unless it is a story recap.
-- Titles are short with 1-2 emojis (😭 🥹 💔 🔥 🤣). All caps works for Speed moments.
+## Still-working extras
+- Short punchy reaction: `Super idol 🇨🇳🍼`, `China I'm back with a gift!`
+- Wholesome: `{S} believed in them when nobody else did 🥹❤️`, `Unc really cares for {S} ❤️‍🩹`
+- Quick-skill: `it's crazy how QUICK he learned that 💀🙏`
+- Funny object bit: `Bro has a {object} inside 😭`
+- Question to drive comments: `How would you rate {S}'s sound effects?`
 
-## Timing (UTC / Asuncion UTC-3)
-- Primary: 10-11 UTC / 07-08
-- Secondary: 17 UTC / 14
-- Optional: 04-07 UTC / 01-04
-- Avoid: 09, 13, 16, 18 UTC
+## Per-streamer angles
+- **IShowSpeed:** China trip, reunions (Ronaldo, Unc), gifts, absurd matchups. Highest volume and reach.
+- **Kai Cenat:** event mentions and cameos (Drake/Fortnite), #kaicenatshorts. Test slot.
+- **CaseOh:** sound effects, laughing at movie scenes, underdog or wholesome beats. Test slot.
 
-## Topics now
-- IShowSpeed China/Asia tour: Ronaldo, Unc, gifts, fan moments
-- Kai Cenat event moments (Drake/Fortnite)
-- CaseOh: low velocity, so use only emotional or underdog angles
+## Tags to try
+#shorts, #kaicenatshorts, #aura, #67, #backrooms (rising, mostly single-channel)
 
-## Retired / unproven
-- Official trailer titles: 26k-56k vph and only on the streamers' own channels. Not reusable.
-- "yourrage" tag: single channel, watch only.
+## Posting slots (UTC / Asuncion)
+- 17:00 / 14:00 (primary)
+- 10:00-11:00 / 07:00-08:00 (secondary)
+- 04:00-07:00 / 01:00-04:00 (test)
+- Avoid 19:00-21:00 UTC for now
+
+## Avoid
+- Over 60s clips (18k avg vph).
+- Trailers and long or live-style formats.

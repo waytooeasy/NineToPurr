@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "sample": [
     "FzjBQf1cVpI",
-    "wksjnqaaIVg",
     "x3Jk_9YxcGA",
+    "wksjnqaaIVg",
     "_UkN3P-hFa8",
-    "yNv4HWPNQPw",
     "5g2jr3-O-vY",
-    "SlLnfqcIc7c",
-    "Q71LEt0t9G4"
+    "yNv4HWPNQPw",
+    "Q71LEt0t9G4",
+    "SlLnfqcIc7c"
   ],
-  "seen": 3,
+  "seen": 4,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
@@ -23,9 +23,9 @@
     "highlight_on": true,
     "highlights": [
       "#FFE600",
-      "#FF00AA"
+      "#FF2DA8"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Captions appear in bold sans-serif, mostly uppercase or all-caps, placed lower-center on vertical shorts."
+  "notes": "Captions appear in bold sans-serif with black outlines, mostly lower-third placement; a few use colored emphasis."
 }
