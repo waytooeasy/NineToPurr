@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sample": 40,
-  "title_share": 0.0,
-  "title_tags": 0,
+  "title_share": 0.006,
+  "title_tags": 3,
   "generic": [
     "#edit"
   ],
@@ -11,11 +11,11 @@
     "Kai Cenat": "#kaicenat"
   },
   "keywords": [
+    "kai live",
     "funny",
     "gaming",
     "case",
     "streamer",
-    "kai live",
     "horror",
     "scary",
     "horror gaming"
