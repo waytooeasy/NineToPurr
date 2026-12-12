@@ -1,31 +1,37 @@
-# Format Library (updated 2026-12-11)
-Use these as patterns. Always cut from our own sourced streamer footage.
+# Format Library (updated 2026-12-12)
+Copy structure only. Clips come from the streamer's own streams. Never reuse competitor videos.
 
-## Length and structure
-- Target 16-35s. Hard cap 60s.
-- First 2s must show the peak or the question. No intro.
-- Close on the payoff, then cut. Loop-friendly endings are preferred.
+## Title formats (ranked by recent vph)
+1. `{S} gets mentioned at {event} 🤣` - cameo or name-drop, 16s works (40k vph)
+2. `Nobody cared in {year} but now... 🥶` - then-vs-now (42k vph)
+3. `Best example of not giving up FR ❤️‍🩹` - inspirational (20k vph)
+4. `{S} met the smartest {person} alive 💀` - superlative encounter (14k vph)
+5. `{Name} promised his dad he'd come back 💔` - emotional story arc, number the parts (4-11k vph)
+6. `{S} explains why he {did X}` - drama follow-up, post fast (7k vph)
+7. `Bro raced the fastest {thing} in {place} 💨` - novelty challenge (10k vph)
+8. `{S} couldn't stop laughing at {scene}` - reaction (4.7k vph)
 
-## Title formats (ranked by evidence)
-1. `{Streamer} Gets Mentioned At {Event} 🤣` - live-event or celeb moment.
-2. `This Is How {Name} Became a {X} 💔` - emotional arc, setup then payoff.
-3. `Bro {did extreme thing} {flag/emoji}` - extreme-fact hook.
-4. `{Streamer} Believed in Them When Nobody Else Did 🥹❤️` - wholesome.
-5. `It's crazy how QUICK he {learned/did} that 💀🙏` - wow reaction.
-6. `How Would You Rate {Streamer}'s {thing}?` - comment-bait question (12.8k vph, CaseOh).
-7. `{Streamer} Couldn't Stop Laughing At {X}` / `Could NOT Prepare For {X}` - reaction (CaseOh).
+## Style rules
+- End the title with 1-2 emotion emojis: 💔 ❤️‍🩹 🥶 💀.
+- Keep titles under about 60 characters, lowercase-casual tone.
+- Use recurring character names and 'Season N' / 'Part N' for series.
+- Add the streamer hashtag only when the title is short.
 
-## Emoji
-- Emotional: 💔 🥹 ❤️‍🩹. Funny: 💀 🤣 😭. Use 1-2 max.
+## Length
+- Sweet spot is 16-30s (avg 16k vph). 46-60s is fine for story arcs (15k vph).
+- Avoid 31-45s filler (avg 10k) and anything over 60s unless it is a trailer or news.
 
-## Posting windows
-- Primary 10:00-13:00 UTC (07:00-10:00 Asuncion). Secondary 16:00-17:00 UTC (13:00-14:00 Asuncion).
-- Avoid 03:00-06:00 UTC.
+## Post windows (UTC / Asuncion)
+- 10-13 UTC / 07-10: best sustained.
+- 15-17 UTC / 12-14: strong.
+- 21 UTC / 18: news and live-driven drops.
+- Avoid 03-09 UTC.
 
-## Priority streamers
-- Kai Cenat (event moments, Marvel watch-along reactions; no movie footage).
-- CaseOh (reactions, scares). IShowSpeed only for standout moments.
+## Streamer angles
+- **Kai Cenat**: event cameos, Marvel and Drake tie-ins, big-stream moments. Underserved.
+- **CaseOh**: drama explanations and movie-scene reactions.
+- **IShowSpeed**: emotional or wholesome arcs (Mateo, Unc), robots and China content. Skip generic funny clips.
 
-## Rules
-- Metadata and patterns only from competitors. No downloading or re-uploading.
-- Do not copy full-stream VODs or licensed movie footage.
+## Watch
+- Tag 'yourrage' (1 channel only, unconfirmed).
+- xQc and Ludwig as possible adds.

@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "sample": 40,
-  "title_share": 0.006,
+  "title_share": 0.009,
   "title_tags": 3,
   "generic": [
-    "#edit"
+    "#edit",
+    "#wholesome"
   ],
   "streamers": {
     "IShowSpeed": "#ishowspeed",
@@ -14,10 +15,10 @@
     "kai live",
     "funny",
     "gaming",
-    "case",
-    "streamer",
     "horror",
+    "case",
     "scary",
+    "streamer",
     "horror gaming"
   ]
 }

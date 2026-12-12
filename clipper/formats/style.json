@@ -1,33 +1,32 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "sample": [
-    "wlTV4bN2jeA",
+    "cgVFfKq6Py0",
+    "0LtOY9SOpk0",
     "_UkN3P-hFa8",
-    "Q71LEt0t9G4",
-    "SlLnfqcIc7c",
     "RKcq4G6iW8w",
+    "SlLnfqcIc7c",
     "3iay4hkp0ek",
-    "4SFYY1jxCmU",
-    "XgKswyQahtA"
+    "awEQ1FaWJQY",
+    "4SFYY1jxCmU"
   ],
-  "seen": 6,
+  "seen": 5,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FFE600",
+    "highlight": "#E6E600",
     "outline": "#000000",
     "words": 3,
-    "position": "middle",
+    "position": "lower",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FFE600",
+      "#E6E600",
       "#FF2A2A",
-      "#C8FF00",
-      "#FF6EC7"
+      "#FFD400"
     ]
   },
-  "layout": "stack",
-  "notes": "Captions burned in as bold uppercase text; accent words recoloured for emphasis; mostly stacked top/bottom panels."
+  "layout": "fullbleed",
+  "notes": "Vertical 9:16 frames; captions appear mid-to-lower frame, with brief word-by-word highlights."
 }
