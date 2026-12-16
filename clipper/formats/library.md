@@ -1,37 +1,35 @@
 # Format Library (updated 2026-12-16)
 
-## Rules
-- Length: 12-28s. Under 30s averages about 28k vph. Over 30s drops to about 12k. Avoid over 60s.
-- Title: short, 1-2 emojis at the end (😂 💀 😭 😳). Name the guest or celebrity when there is one.
-- One clear payoff moment. Cut setup to 3s or less.
-- Original edits only. Metadata is for inspiration, never copy competitor videos.
+## Rules that work
+- Length: **16-30s** (best), hard cap 45s.
+- Title: 4-10 words, with 1-2 closing emoji (😂 💀 😭 😳). No hashtags needed.
+- Open on the punchline setup in the first 1-2s, then deliver the payoff. Keep it to one moment per Short.
+- Use celebrity-guest moments within 24-48h of the stream. They are perishable.
 
-## Title templates (ranked by vph)
-1. `{Streamer} Gets Ignored By {Celebrity} 😂` (guest awkward moment)
-2. `They Called {Name} A Loser… Big Mistake 😳` (revenge/payoff)
-3. `Nobody cared in {year} but now... 🥶` (curiosity gap)
-4. `{Streamer} Asks {Guest} A Question 😂` / `{Streamer} Tells {Group} To Be Quiet 😂`
-5. `{Streamer} Said Nobody Can Stop His Move…💀😭` (challenge then fail/win)
-- Also working: `{Streamer} Gets Cooked By His Chat 😭`, `He will remember this for sure 💀`, `{Streamer} Met The Smartest Kid Alive 💀`, `Unc really cares for {Streamer} ❤️‍🩹` (wholesome).
+## Hook templates
+1. `{S} gets ignored by {celebrity} 😂`
+2. `{S} asks {celebrity} a question 😂`
+3. `They called {name} a loser… big mistake 😳`
+4. `Nobody cared in {year} but now… 🥶`
+5. `{S} met the smartest kid alive 💀`
 
-## Content types that work
-- Celebrity or guest interactions on big streams (Kai x Marvel cast): top performers.
-- Chat roasts and meme reactions.
-- Narrative recap shorts (underdog/revenge/payoff): the GoofyRecaps style.
-- Tech or robot novelty with a callback hook ("robots are gonna remember this").
-- Wholesome moments (❤️‍🩹).
-
-## Posting windows
-- 18-20 UTC (15-17 Asuncion): best.
-- 08 UTC (05 Asuncion): strong for Kai.
-- 15 UTC (12 Asuncion): ok.
-- Avoid 12-13 UTC and 21 UTC. Small sample, so keep testing.
+## Backup patterns
+- `{S} gets cooked by his chat 😭`
+- `{S} fakes {event} on {site} 😂`
+- `This kid's drawing made {S} break character 😭`
+- `He will remember this for sure 💀`
 
 ## Streamer priority
-- Kai Cenat first: high vph, only 1 clipper.
-- Test: xQc, Quin69, TheBurntPeanut, fuslie.
-- Low priority: IShowSpeed (crowded, 3.7k avg vph), CaseOh (7k avg vph, avoid 60s+).
+1. Kai Cenat (guest and celebrity moments)
+2. IShowSpeed (kids, strangers, bits)
+3. CaseOh (add and test)
 
-## Watchlist
-- #yourrage (1 channel only, unproven).
-- Streamer birthday and event streams as live-demand spikes.
+## Post windows (UTC / Asuncion)
+- 18:00 / 15:00 (best)
+- 08:00 / 05:00
+- 20:00 / 17:00 (test)
+- Avoid 13:00 and 21:00 UTC
+
+## Don'ts
+- Don't go over 45s unless the story needs it (avg vph drops).
+- Never download or re-upload competitor videos. Edit only from permitted sources.
