@@ -1,31 +1,37 @@
-# Format Library (updated 2026-12-14)
-
-## Length
-- Target 20-30s. Acceptable up to 45s. Avoid over 60s unless the payoff needs it.
-
-## Title hooks (1 line, 1-2 emoji at the end, no hashtags needed)
-- Underdog revenge: `They called {Name} a loser… big mistake 😳`
-- Then vs now: `Nobody cared in {year} but now… 🥶`
-- Payoff tease: `{Name} will remember this for sure 💀`
-- Absurd premise: `{Streamer} fakes / tests {premise} on {platform} 😂`
-- Emotional arc: `Nobody believed in {Name}… 😂` / `{Name} promised his dad he'd come back 💔`
-- Deadpan: `Literally suffering from success 🥶`, `it's crazy how QUICK he learned that 💀`
-
-## Content angles that work
-- Ongoing storylines with a named side character (e.g. Mateo) so viewers return.
-- Robot or AI encounters with a reaction payoff.
-- Wholesome or family beats (dad, Unc) with a heart emoji.
-- Funny "test" or prank premises stated in the title.
-
-## Posting windows
-- 11:00-18:00 UTC (08:00-15:00 America/Asuncion). Best signals at 18, 15 and 13 UTC.
-- Skip 03:00-09:00 UTC unless testing.
-
-## Streamer priorities
-- Core: IShowSpeed.
-- Test slot: CaseOh (strong 7d). Use 20-45s cuts.
-- Candidates: xQc, Kai Cenat (small test).
+# Format Library (updated 2026-12-16)
 
 ## Rules
-- Original edits only. Use competitor data for ideas and metadata, and never download or re-upload their videos.
-- Treat small-sample stats (n<5) as directional.
+- Length: 12-28s. Under 30s averages about 28k vph. Over 30s drops to about 12k. Avoid over 60s.
+- Title: short, 1-2 emojis at the end (😂 💀 😭 😳). Name the guest or celebrity when there is one.
+- One clear payoff moment. Cut setup to 3s or less.
+- Original edits only. Metadata is for inspiration, never copy competitor videos.
+
+## Title templates (ranked by vph)
+1. `{Streamer} Gets Ignored By {Celebrity} 😂` (guest awkward moment)
+2. `They Called {Name} A Loser… Big Mistake 😳` (revenge/payoff)
+3. `Nobody cared in {year} but now... 🥶` (curiosity gap)
+4. `{Streamer} Asks {Guest} A Question 😂` / `{Streamer} Tells {Group} To Be Quiet 😂`
+5. `{Streamer} Said Nobody Can Stop His Move…💀😭` (challenge then fail/win)
+- Also working: `{Streamer} Gets Cooked By His Chat 😭`, `He will remember this for sure 💀`, `{Streamer} Met The Smartest Kid Alive 💀`, `Unc really cares for {Streamer} ❤️‍🩹` (wholesome).
+
+## Content types that work
+- Celebrity or guest interactions on big streams (Kai x Marvel cast): top performers.
+- Chat roasts and meme reactions.
+- Narrative recap shorts (underdog/revenge/payoff): the GoofyRecaps style.
+- Tech or robot novelty with a callback hook ("robots are gonna remember this").
+- Wholesome moments (❤️‍🩹).
+
+## Posting windows
+- 18-20 UTC (15-17 Asuncion): best.
+- 08 UTC (05 Asuncion): strong for Kai.
+- 15 UTC (12 Asuncion): ok.
+- Avoid 12-13 UTC and 21 UTC. Small sample, so keep testing.
+
+## Streamer priority
+- Kai Cenat first: high vph, only 1 clipper.
+- Test: xQc, Quin69, TheBurntPeanut, fuslie.
+- Low priority: IShowSpeed (crowded, 3.7k avg vph), CaseOh (7k avg vph, avoid 60s+).
+
+## Watchlist
+- #yourrage (1 channel only, unproven).
+- Streamer birthday and event streams as live-demand spikes.

@@ -1,33 +1,31 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "sample": [
+    "YxmYwPWNlFs",
+    "_hjNj3P1Xoc",
     "akjGFX8zp9w",
     "0LtOY9SOpk0",
-    "Vqpv0KNqhRU",
+    "Z-zmFoMQih0",
     "SoHzm57ZiyA",
-    "r_UbqSvEbFc",
-    "3iay4hkp0ek",
-    "wFswLO-AVVY",
-    "BrERRwYhQdI"
+    "kNUKpv6AZ34",
+    "bG4zn5hUZGs"
   ],
-  "seen": 7,
+  "seen": 6,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#33FF33",
+    "highlight": "#7CFC00",
     "outline": "#000000",
     "words": 2,
-    "position": "lower",
+    "position": "middle",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#33FF33",
-      "#FF2A2A",
-      "#D4FF00",
-      "#00E5FF"
+      "#7CFC00",
+      "#FFD700"
     ]
   },
   "layout": "stack",
-  "notes": "Bold uppercase captions with colored emphasis words; stacked split-screen layouts; watermark handles present."
+  "notes": "Captions appear in bold uppercase sans with black outline or box; green highlights on key words; mostly mid-lower placement."
 }
