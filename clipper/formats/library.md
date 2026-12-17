@@ -1,35 +1,30 @@
-# Format Library (updated 2026-12-16)
+# Format Library (updated 2026-12-17)
 
-## Rules that work
-- Length: **16-30s** (best), hard cap 45s.
-- Title: 4-10 words, with 1-2 closing emoji (😂 💀 😭 😳). No hashtags needed.
-- Open on the punchline setup in the first 1-2s, then deliver the payoff. Keep it to one moment per Short.
-- Use celebrity-guest moments within 24-48h of the stream. They are perishable.
+## Title formulas (copy structure, not wording)
+- **Ignored/Asked:** {Streamer} gets ignored by {celebrity} 😂 (39.5k vph peak)
+- **Insult-then-payoff:** They called {Streamer} a loser… big mistake 😳 (34.6k)
+- **Nostalgia flip:** Nobody cared in {year} but now… 🥶 (19.6k)
+- **Bold claim:** {Streamer} said nobody can stop his move…💀 (12.3k)
+- **Remember-this:** {Thing} is gonna remember this 😳 / He will remember this for sure 💀 (12.8-16.9k)
+- **Celeb interaction:** {Streamer} asks {celebrity} a question 😂 / wants to use {iconic prop} 😂
+- **Wholesome:** W {Streamer} for this ❤️‍🩹 (lower, about 3.5k; use sparingly)
 
-## Hook templates
-1. `{S} gets ignored by {celebrity} 😂`
-2. `{S} asks {celebrity} a question 😂`
-3. `They called {name} a loser… big mistake 😳`
-4. `Nobody cared in {year} but now… 🥶`
-5. `{S} met the smartest kid alive 💀`
+## Rules
+- Length: 18-25s is the sweet spot. Up to 30s is fine; under 15s underperforms.
+- Title: short, one emoji (😂 💀 😳 😭), no more than 2. Name the streamer or celebrity up front.
+- Hook: the setup or reaction must land in the first 3s, with the payoff by about 10s.
+- Tease with an incomplete outcome ("…big mistake"), then pay it off in the clip.
+- Celebrity-guest moments (Marvel cast, A-listers) are the strongest current angle. Check for newly aired guest streams.
 
-## Backup patterns
-- `{S} gets cooked by his chat 😭`
-- `{S} fakes {event} on {site} 😂`
-- `This kid's drawing made {S} break character 😭`
-- `He will remember this for sure 💀`
+## Post windows (UTC / Asuncion UTC-3)
+- 17-18 UTC / 14-15: best so far.
+- 15 UTC / 12.
+- 08 UTC / 05: good, but likely confounded.
+- Avoid 12 UTC / 09.
 
 ## Streamer priority
-1. Kai Cenat (guest and celebrity moments)
-2. IShowSpeed (kids, strangers, bits)
-3. CaseOh (add and test)
+Kai Cenat > CaseOh (test) > IShowSpeed. Watchlist: Caedrel, Northernlion.
 
-## Post windows (UTC / Asuncion)
-- 18:00 / 15:00 (best)
-- 08:00 / 05:00
-- 20:00 / 17:00 (test)
-- Avoid 13:00 and 21:00 UTC
-
-## Don'ts
-- Don't go over 45s unless the story needs it (avg vph drops).
-- Never download or re-upload competitor videos. Edit only from permitted sources.
+## Do not
+- Download or re-upload competitor videos.
+- Chase single-channel tags (e.g. yourrage) as trends.

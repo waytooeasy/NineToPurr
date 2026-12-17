@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sample": [
     "_hjNj3P1Xoc",
     "akjGFX8zp9w",
@@ -7,25 +7,25 @@
     "Z-zmFoMQih0",
     "SoHzm57ZiyA",
     "Vqpv0KNqhRU",
-    "bG4zn5hUZGs",
-    "kNUKpv6AZ34"
+    "BYSa0lNIr2M",
+    "bG4zn5hUZGs"
   ],
-  "seen": 6,
+  "seen": 8,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
     "highlight": "#39FF14",
     "outline": "#000000",
     "words": 2,
-    "position": "lower",
+    "position": "middle",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
       "#39FF14",
-      "#D4FF00"
+      "#B6FF00"
     ]
   },
   "layout": "stack",
-  "notes": "Captions appear in bold uppercase, mostly lower-middle; some use black boxes, others green/yellow highlight words."
+  "notes": "Mostly fullbleed vertical frames; stacked split-screen in one; captions bold uppercase, green emphasis."
 }
