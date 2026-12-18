@@ -1,31 +1,33 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sample": [
-    "_hjNj3P1Xoc",
     "akjGFX8zp9w",
-    "0LtOY9SOpk0",
-    "Z-zmFoMQih0",
+    "oK1_mCXCbNo",
+    "U5C6_AITC8I",
+    "JHnliNLIA4w",
     "SoHzm57ZiyA",
     "Vqpv0KNqhRU",
     "BYSa0lNIr2M",
-    "bG4zn5hUZGs"
+    "r_UbqSvEbFc"
   ],
-  "seen": 8,
+  "seen": 6,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#39FF14",
+    "highlight": "#33FF33",
     "outline": "#000000",
-    "words": 2,
-    "position": "middle",
+    "words": 3,
+    "position": "lower",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#39FF14",
-      "#B6FF00"
+      "#33FF33",
+      "#FF3B1F",
+      "#E8FF2A",
+      "#FFFF00"
     ]
   },
   "layout": "stack",
-  "notes": "Mostly fullbleed vertical frames; stacked split-screen in one; captions bold uppercase, green emphasis."
+  "notes": "Stacked two-panel reaction format; captions are bold uppercase with black outline and colored highlight words."
 }

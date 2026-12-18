@@ -1,30 +1,36 @@
-# Format Library (updated 2026-12-17)
+# Format Library (updated 2026-12-18)
 
 ## Title formulas (copy structure, not wording)
-- **Ignored/Asked:** {Streamer} gets ignored by {celebrity} 😂 (39.5k vph peak)
-- **Insult-then-payoff:** They called {Streamer} a loser… big mistake 😳 (34.6k)
-- **Nostalgia flip:** Nobody cared in {year} but now… 🥶 (19.6k)
-- **Bold claim:** {Streamer} said nobody can stop his move…💀 (12.3k)
-- **Remember-this:** {Thing} is gonna remember this 😳 / He will remember this for sure 💀 (12.8-16.9k)
-- **Celeb interaction:** {Streamer} asks {celebrity} a question 😂 / wants to use {iconic prop} 😂
-- **Wholesome:** W {Streamer} for this ❤️‍🩹 (lower, about 3.5k; use sparingly)
+- Revenge/payoff: 'They called {X} a loser… big mistake 😳'
+- Transformation: 'Bro became {NPC/robot} in his own stream 😂😂'
+- Consequence tease: 'He will remember this for sure 💀💀'
+- Bold claim + payoff: '{S} said nobody can stop his move…💀😭'
+- Prank/fake: '{S} fakes {absurd thing} on {platform} 😂'
+- Fan breaks streamer: 'This kid's {thing} made {S} break character 😭'
+- Chat roast: '{S} gets cooked by his chat 😭'
+- Gift/wholesome: '{S} surprises {person} with {gift} ❤️‍🩹' / '{Person} gifts {S} a {luxury item} 👀🔥'
+- Fan-bait reveal: '{S} reveals what {celebrity} is really like in person 🔥'
 
-## Rules
-- Length: 18-25s is the sweet spot. Up to 30s is fine; under 15s underperforms.
-- Title: short, one emoji (😂 💀 😳 😭), no more than 2. Name the streamer or celebrity up front.
-- Hook: the setup or reaction must land in the first 3s, with the payoff by about 10s.
-- Tease with an incomplete outcome ("…big mistake"), then pay it off in the clip.
-- Celebrity-guest moments (Marvel cast, A-listers) are the strongest current angle. Check for newly aired guest streams.
+## Style rules
+- 1-2 emojis at the end (😭 💀 😂 😳 are the proven ones). A 3rd-person 'he/bro' hook works with no name.
+- Name the streamer only when they are the draw. Use '{S}' plus a specific noun for named streamers (Kai Cenat, IShowSpeed).
+- Put the hook in the first 2 seconds, and the title should create a question the clip answers.
 
-## Post windows (UTC / Asuncion UTC-3)
-- 17-18 UTC / 14-15: best so far.
-- 15 UTC / 12.
-- 08 UTC / 05: good, but likely confounded.
-- Avoid 12 UTC / 09.
+## Length
+- Sweet spot 20-45s. Reaction or gift clips can run 12-25s. Keep them tight, with no dead air at the end.
 
-## Streamer priority
-Kai Cenat > CaseOh (test) > IShowSpeed. Watchlist: Caedrel, Northernlion.
+## Timing (UTC / America/Asuncion UTC-3)
+- Main slot 18:00 UTC (15:00). Second slot 21:00 UTC (18:00).
+- Avoid 20, 22 and 23 UTC.
 
-## Do not
-- Download or re-upload competitor videos.
-- Chase single-channel tags (e.g. yourrage) as trends.
+## Current themes (refresh weekly)
+- Kai Cenat AMP 7 Days of Christmas (snowballs, gifts, family surprises). Peak is now, so fade after the event.
+- IShowSpeed Omegle, fake-out and 'break character' moments.
+
+## Not yet proven (test before relying on)
+- The 'yourrage' tag (1 channel only).
+- CaseOh volume (conflicting data).
+- Hour-of-day effects (small sample).
+
+## Hard rule
+- Metadata is research only. Never download or re-upload competitor videos. Cut only from our own sourced footage.
