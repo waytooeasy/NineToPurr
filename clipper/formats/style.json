@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sample": [
-    "akjGFX8zp9w",
+    "YRGnfBES_yE",
     "oK1_mCXCbNo",
-    "U5C6_AITC8I",
-    "JHnliNLIA4w",
+    "akjGFX8zp9w",
+    "WatrHw81o3s",
     "SoHzm57ZiyA",
     "Vqpv0KNqhRU",
-    "BYSa0lNIr2M",
-    "r_UbqSvEbFc"
+    "JHnliNLIA4w",
+    "59G3mVl6s1E"
   ],
-  "seen": 6,
+  "seen": 8,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#33FF33",
+    "highlight": "#39FF14",
     "outline": "#000000",
-    "words": 3,
-    "position": "lower",
+    "words": 2,
+    "position": "middle",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#33FF33",
-      "#FF3B1F",
-      "#E8FF2A",
-      "#FFFF00"
+      "#39FF14",
+      "#FF2D2D",
+      "#FFFF00",
+      "#FF1493"
     ]
   },
   "layout": "stack",
-  "notes": "Stacked two-panel reaction format; captions are bold uppercase with black outline and colored highlight words."
+  "notes": "Bold uppercase captions with colored emphasis words; frames show varied neon highlight colors, mostly black outlines, mixed positions."
 }
