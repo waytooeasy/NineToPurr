@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sample": [
     "YRGnfBES_yE",
-    "oK1_mCXCbNo",
+    "g5UAPrHQ3hg",
+    "W9N2kSPHOZ4",
+    "0-_X3xyrGsI",
     "akjGFX8zp9w",
+    "oK1_mCXCbNo",
     "WatrHw81o3s",
-    "SoHzm57ZiyA",
-    "Vqpv0KNqhRU",
-    "JHnliNLIA4w",
-    "59G3mVl6s1E"
+    "_nGT4KSa1sQ"
   ],
-  "seen": 8,
+  "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#39FF14",
+    "highlight": "#FF1493",
     "outline": "#000000",
     "words": 2,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#39FF14",
-      "#FF2D2D",
-      "#FFFF00",
-      "#FF1493"
+      "#FF1493",
+      "#00FF00",
+      "#FF3B3B",
+      "#00E5FF"
     ]
   },
-  "layout": "stack",
-  "notes": "Bold uppercase captions with colored emphasis words; frames show varied neon highlight colors, mostly black outlines, mixed positions."
+  "layout": "fullbleed",
+  "notes": "Captions appear in bold uppercase with bright highlight colours, mostly fullbleed vertical video."
 }

@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sample": 40,
-  "title_share": 0.056,
+  "title_share": 0.004,
   "title_tags": 1,
   "generic": [
     "#edit",
-    "#robot",
     "#funny"
   ],
   "streamers": {
@@ -18,8 +17,8 @@
     "gaming",
     "kai live",
     "case",
-    "streamer",
     "horror",
-    "horror gaming"
+    "horror gaming",
+    "jumpscare"
   ]
 }
