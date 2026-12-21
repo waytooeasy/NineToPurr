@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sample": [
     "YRGnfBES_yE",
+    "8alRUWa8NW4",
     "g5UAPrHQ3hg",
     "W9N2kSPHOZ4",
+    "Hvz6QjJ1FW0",
+    "1fM3bVpPJ44",
     "0-_X3xyrGsI",
-    "akjGFX8zp9w",
-    "oK1_mCXCbNo",
-    "WatrHw81o3s",
-    "_nGT4KSa1sQ"
+    "oK1_mCXCbNo"
   ],
   "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF1493",
+    "highlight": "#FF1FC8",
     "outline": "#000000",
     "words": 2,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF1493",
-      "#00FF00",
-      "#FF3B3B",
-      "#00E5FF"
+      "#FF1FC8",
+      "#B6FF1F",
+      "#FFE61F",
+      "#FF3B1F"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Captions appear in bold uppercase with bright highlight colours, mostly fullbleed vertical video."
+  "notes": "Captions appear mid-frame in bold sans-serif with colored emphasis; some frames use letterbox stacked split screen."
 }
