@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sample": [
     "YRGnfBES_yE",
     "8alRUWa8NW4",
+    "KFznJU5EJH4",
     "g5UAPrHQ3hg",
     "W9N2kSPHOZ4",
     "Hvz6QjJ1FW0",
-    "1fM3bVpPJ44",
-    "0-_X3xyrGsI",
+    "HgjE1xT4zjo",
     "oK1_mCXCbNo"
   ],
-  "seen": 9,
+  "seen": 8,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF1FC8",
+    "highlight": "#FF1FD0",
     "outline": "#000000",
     "words": 2,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF1FC8",
+      "#FF1FD0",
       "#B6FF1F",
-      "#FFE61F",
-      "#FF3B1F"
+      "#FFE81F",
+      "#FF2A2A"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Captions appear mid-frame in bold sans-serif with colored emphasis; some frames use letterbox stacked split screen."
+  "notes": "Bold uppercase neon captions, mostly middle-positioned, with colourful highlight words; vertical fullbleed clips."
 }

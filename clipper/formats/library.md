@@ -1,40 +1,39 @@
-# Format Library (updated 2026-12-21)
+# Format Library (updated 2026-12-22)
 
-Metadata-derived patterns only. Copy the structure, never the competitor video.
+## Rules that work
+- Length 20-45s. Under 15s is weak. Over 60s is weak.
+- Open on the payoff or reaction in the first 2s, with a short caption-style title.
+- 1-2 emojis at the end (😂 💀 😭 😳 🥶).
+- One clear moment per clip. Cut dead air.
+- Post within 24h of the stream moment.
 
-## Length
-- Target 31-45s (best reliable avg vph).
-- 16-30s is acceptable. Use <=15s only for single-beat gags.
-- Avoid >60s.
+## Title/hook templates
+1. {Streamer} accidentally {did something unexpected} 😂
+2. {Streamer} vs {a real pro/specialist} 😳
+3. He said {bold claim}… 🥶💀
+4. That {kid/fan} will remember this FOREVER 🙌
+5. She didn't believe it was really {Streamer} 😂
 
-## Hook templates
-1. {Streamer} would be so proud 😂🔥
-2. That kid will remember this FOREVER 🙌
-3. {Streamer} vs Professional {Thing}!
-4. She didn't believe it was really {Streamer} 😂
-5. Bro became NPC in his own stream 😂😂
+## Also working (variants)
+- {Streamer} finally made it to {place} for this 😳
+- Why would {Streamer} say that at the end 😭
+- Bro became an NPC in his own stream 😂 (gaming/meme framing)
+- {Streamer} had to {challenge} for ${big prize} 💀
 
-## Proven angles
-- Wholesome fan or kid moment: open on the fan's reaction.
-- Challenge or duel against an expert: show the stakes in the first 2s.
-- Disbelief or recognition ("didn't believe it was really X").
-- Ronaldo/flex fan-rivalry bait for Speed.
-- Stream-behavior labels ("became NPC", "crashes out").
+## Topic angles
+- IShowSpeed: China trip, Ronaldo, food/KFC, fans meeting him, challenges.
+- CaseOh: tighter, funnier cuts under 45s (his 94-119s clips lag).
+- Wholesome fan/kid moments get strong reach.
 
-## Title style
-- Short, casual, lowercase-feeling, 1-2 emojis at the end (😂 💀 😭 🥶 🙌).
-- Use the streamer's first name or nickname. Hashtag only the streamer, if at all.
+## Post windows (soft data)
+- 17:00-18:00 UTC (14:00-15:00 Asuncion)
+- 10:00-12:00 UTC (07:00-09:00 Asuncion)
+- 00:00 UTC (21:00 Asuncion)
 
-## Post windows (UTC / Asuncion UTC-3)
-- 17-19 UTC / 14-16
-- 11-12 UTC / 08-09
-- 00-03 UTC / 21-00
+## Avoid
+- Over 60s clips.
+- Promo or merch-style titles ("SHOP NOW" got 9.7k vph).
+- Posting at 16:00 or 21:00 UTC.
 
-## Streamer priority
-1. Kai Cenat (low competition, high vph)
-2. IShowSpeed (high volume, crowded)
-3. CaseOh (lower vph, keep clips short)
-
-## Dropped / ignore
-- Emoji-only titles and official-channel merch promos.
-- The "yourrage" tag (single-channel, not a trend).
+## Test queue
+- Kai Cenat (first), Quin69, EmjayPlayss, richyidk. Tags to watch: yourrage, backrooms, aura.
