@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sample": [
     "YRGnfBES_yE",
+    "TUhTLMXk69U",
     "8alRUWa8NW4",
     "KFznJU5EJH4",
     "g5UAPrHQ3hg",
-    "W9N2kSPHOZ4",
-    "Hvz6QjJ1FW0",
+    "4_KopqtW-Ks",
     "HgjE1xT4zjo",
-    "oK1_mCXCbNo"
+    "1fM3bVpPJ44"
   ],
-  "seen": 8,
+  "seen": 6,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF1FD0",
+    "highlight": "#FF1EC8",
     "outline": "#000000",
     "words": 2,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF1FD0",
-      "#B6FF1F",
-      "#FFE81F",
-      "#FF2A2A"
+      "#FF1EC8",
+      "#32E632",
+      "#FFD21E",
+      "#FF3232"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Bold uppercase neon captions, mostly middle-positioned, with colourful highlight words; vertical fullbleed clips."
+  "notes": "Vertical shorts with bold uppercase captions; colored emphasis words vary (pink, green, yellow, red) with dark outlines."
 }

@@ -1,24 +1,22 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sample": 40,
-  "title_share": 0.022,
+  "title_share": 0.032,
   "title_tags": 1,
   "generic": [
     "#edit",
-    "#ronaldo",
-    "#viral",
-    "#funny",
-    "#mrbeast"
+    "#ronaldo"
   ],
   "streamers": {
-    "IShowSpeed": "#ishowspeed"
+    "IShowSpeed": "#ishowspeed",
+    "Kai Cenat": "#kaicenat"
   },
   "keywords": [
     "edits",
+    "kai live",
     "funny",
     "gaming",
     "case",
-    "streamer",
     "horror",
     "horror gaming",
     "jumpscare"

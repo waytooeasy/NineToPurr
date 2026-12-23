@@ -1,39 +1,31 @@
-# Format Library (updated 2026-12-22)
+# Format Library (updated 2026-12-23)
 
-## Rules that work
-- Length 20-45s. Under 15s is weak. Over 60s is weak.
-- Open on the payoff or reaction in the first 2s, with a short caption-style title.
-- 1-2 emojis at the end (😂 💀 😭 😳 🥶).
-- One clear moment per clip. Cut dead air.
-- Post within 24h of the stream moment.
+## Length
+- Default 16-30s; 31-45s is OK for a story with a payoff. 46-60s only for a big emotional or story moment.
+- Under 15s works for Kai Cenat one-liners. Avoid over 60s.
 
 ## Title/hook templates
-1. {Streamer} accidentally {did something unexpected} 😂
-2. {Streamer} vs {a real pro/specialist} 😳
-3. He said {bold claim}… 🥶💀
-4. That {kid/fan} will remember this FOREVER 🙌
-5. She didn't believe it was really {Streamer} 😂
+1. `{Streamer} accidentally {X} 😂`
+2. `He said {Streamer} isn't the biggest {X} fan 🥶💀` / `She didn't believe it was really {Streamer} 😂`
+3. `That {person} will remember this FOREVER 🙌`
+4. `Bro was {N} subs away from {N} million... 💔`
+5. `{Streamer} vs {professional / original X} 😳`
+- Extras: `Bro became NPC in his own stream 😂`, `Bro took all of {X}'s aura 🥶`, `{Streamer} meets his tallest fan 😭`, `Why it took him TOO LONG to notice 😭`
 
-## Also working (variants)
-- {Streamer} finally made it to {place} for this 😳
-- Why would {Streamer} say that at the end 😭
-- Bro became an NPC in his own stream 😂 (gaming/meme framing)
-- {Streamer} had to {challenge} for ${big prize} 💀
+## Style
+- Titles are short, in casual "Bro..." voice, with 1-2 emojis at the end (😭😂🥶💀🙌).
+- Open on the payoff or reaction in the first second; no slow intros.
+- Hashtag the streamer (e.g. #ishowspeed) where it fits.
+- Lead with the emotional or wholesome moment, a celebrity or fan meeting, or a funny mishap.
 
-## Topic angles
-- IShowSpeed: China trip, Ronaldo, food/KFC, fans meeting him, challenges.
-- CaseOh: tighter, funnier cuts under 45s (his 94-119s clips lag).
-- Wholesome fan/kid moments get strong reach.
+## Timing (UTC / Asuncion UTC-3)
+- Primary 17:00-18:30 UTC (14:00-15:30).
+- Test 03:00-04:00 UTC (00:00-01:00).
+- Secondary 10:00-12:00 UTC (07:00-09:00).
+- Avoid 20:00-21:00 UTC.
 
-## Post windows (soft data)
-- 17:00-18:00 UTC (14:00-15:00 Asuncion)
-- 10:00-12:00 UTC (07:00-09:00 Asuncion)
-- 00:00 UTC (21:00 Asuncion)
+## Streamer priorities
+- IShowSpeed (China trip, current) > Kai Cenat > CaseOh (backrooms, short clips only).
 
-## Avoid
-- Over 60s clips.
-- Promo or merch-style titles ("SHOP NOW" got 9.7k vph).
-- Posting at 16:00 or 21:00 UTC.
-
-## Test queue
-- Kai Cenat (first), Quin69, EmjayPlayss, richyidk. Tags to watch: yourrage, backrooms, aura.
+## Rules
+- Metadata-driven only. Never download or re-upload competitor videos; edit our own clips from the streamers' content.
