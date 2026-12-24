@@ -1,31 +1,40 @@
-# Format Library (updated 2026-12-23)
+# Format Library (updated 2026-12-24)
+Copy structure and pacing only. Always cut from our own source footage.
+
+## Title/hook templates (ranked by recent vph)
+1. `That {person} will remember this FOREVER 🙌` (wholesome payoff, 44k vph)
+2. `{Streamer} vs {pro/specialist} 😳` (soba eater, Karate Kid, 6-28k)
+3. `Bro {unexpected thing} in his own stream 😂` (NPC clip, 13k)
+4. `She/He didn't believe it was really {Streamer} 😂` (9k)
+5. `{Streamer} accidentally {gave everyone free X} 😂` (16k)
+6. `Bro was {N} subs away from {milestone}...💔` (near-miss, 11k)
+7. `{Streamer} meets his tallest fan 😭` / `{Streamer} finds out what kids did to his {item} 😮` (Kai, 14-16k)
+8. `{Streamer}'s motivation really worked 💀🔥` (11k)
+
+## Title rules
+- 4-9 words. Name the streamer or use "Bro". End with 1-2 emoji (😂 💀 😳 🔥 😭).
+- Hide the payoff and don't spoil the punchline.
+- Add a hashtag only when it helps, e.g. #ishowspeed.
 
 ## Length
-- Default 16-30s; 31-45s is OK for a story with a payoff. 46-60s only for a big emotional or story moment.
-- Under 15s works for Kai Cenat one-liners. Avoid over 60s.
+- Default 15-30s: one beat, one punchline, no filler.
+- 45-55s only for story or emotional arcs (the 54s outlier hit 165k vph; typical 46-60s is about 30k).
+- Under 15s works for a single gag (avg 24k).
 
-## Title/hook templates
-1. `{Streamer} accidentally {X} 😂`
-2. `He said {Streamer} isn't the biggest {X} fan 🥶💀` / `She didn't believe it was really {Streamer} 😂`
-3. `That {person} will remember this FOREVER 🙌`
-4. `Bro was {N} subs away from {N} million... 💔`
-5. `{Streamer} vs {professional / original X} 😳`
-- Extras: `Bro became NPC in his own stream 😂`, `Bro took all of {X}'s aura 🥶`, `{Streamer} meets his tallest fan 😭`, `Why it took him TOO LONG to notice 😭`
+## Content angles that work now
+- Speed's IRL trip: strangers meeting him, food challenges, celebrity or legend meetups, fan reactions.
+- Wholesome fan moments (kids, tallest fan).
+- Streamer vs expert challenges.
+- Funny accidents and milestone near-misses.
+- Kai: reactions to gifts, his car and fans.
+- CaseOh: add more samples next week.
 
-## Style
-- Titles are short, in casual "Bro..." voice, with 1-2 emojis at the end (😭😂🥶💀🙌).
-- Open on the payoff or reaction in the first second; no slow intros.
-- Hashtag the streamer (e.g. #ishowspeed) where it fits.
-- Lead with the emotional or wholesome moment, a celebrity or fan meeting, or a funny mishap.
+## Post windows (UTC / America/Asuncion, UTC-3)
+- 17:00-18:00 / 14:00-15:00 (high but outlier-driven)
+- 03:00 / 00:00
+- 00:00 / 21:00 (most consistent)
+- Avoid 04-07 UTC.
 
-## Timing (UTC / Asuncion UTC-3)
-- Primary 17:00-18:30 UTC (14:00-15:30).
-- Test 03:00-04:00 UTC (00:00-01:00).
-- Secondary 10:00-12:00 UTC (07:00-09:00).
-- Avoid 20:00-21:00 UTC.
-
-## Streamer priorities
-- IShowSpeed (China trip, current) > Kai Cenat > CaseOh (backrooms, short clips only).
-
-## Rules
-- Metadata-driven only. Never download or re-upload competitor videos; edit our own clips from the streamers' content.
+## Watch list
+- #yourrage tag: 13 videos from 1 channel, unconfirmed.
+- Re-test the time windows once there is more data.
