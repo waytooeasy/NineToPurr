@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sample": [
     "YRGnfBES_yE",
-    "TUhTLMXk69U",
-    "RAK3SL7leLU",
+    "dhXsd9pW3Ag",
+    "GitsEObsS8U",
     "8alRUWa8NW4",
+    "HuzG-B_YHbM",
     "KFznJU5EJH4",
-    "g5UAPrHQ3hg",
-    "fci3-JbpNkU",
-    "4_KopqtW-Ks"
+    "4_KopqtW-Ks",
+    "fci3-JbpNkU"
   ],
-  "seen": 5,
+  "seen": 8,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF1FCB",
+    "highlight": "#FF1493",
     "outline": "#000000",
     "words": 2,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF1FCB",
-      "#39FF14",
-      "#FF4500",
-      "#FFD700"
+      "#FF1493",
+      "#FF0000",
+      "#00FF00",
+      "#FFFF00"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Captions appear in bold uppercase, with emphasized words in varied neon colors; one image has a plain lowercase/title-style caption."
+  "notes": "Most captions are bold uppercase with coloured emphasis words; a handful use white text on black boxes."
 }

@@ -1,40 +1,37 @@
-# Format Library (updated 2026-12-24)
-Copy structure and pacing only. Always cut from our own source footage.
+# Format Library (updated 2026-12-25)
 
-## Title/hook templates (ranked by recent vph)
-1. `That {person} will remember this FOREVER 🙌` (wholesome payoff, 44k vph)
-2. `{Streamer} vs {pro/specialist} 😳` (soba eater, Karate Kid, 6-28k)
-3. `Bro {unexpected thing} in his own stream 😂` (NPC clip, 13k)
-4. `She/He didn't believe it was really {Streamer} 😂` (9k)
-5. `{Streamer} accidentally {gave everyone free X} 😂` (16k)
-6. `Bro was {N} subs away from {milestone}...💔` (near-miss, 11k)
-7. `{Streamer} meets his tallest fan 😭` / `{Streamer} finds out what kids did to his {item} 😮` (Kai, 14-16k)
-8. `{Streamer}'s motivation really worked 💀🔥` (11k)
+Rule: patterns come from stats metadata only. Never download or re-upload competitor videos. Cut from our own permitted sources.
 
-## Title rules
-- 4-9 words. Name the streamer or use "Bro". End with 1-2 emoji (😂 💀 😳 🔥 😭).
-- Hide the payoff and don't spoil the punchline.
-- Add a hashtag only when it helps, e.g. #ishowspeed.
+## Format
+- Vertical Short, 60s or less. Default to 30-60s story clips (setup, payoff, reaction). Use 15-30s for pure punchline moments.
+- Avoid more than 60s (164s clip: 8.7k vph).
+- The hook must land in the first 2s. Don't use a slow intro.
+- Title: short, sentence case, 1-2 ending emoji (😂😭🔥😮). Add a hashtag only when it's the streamer tag.
 
-## Length
-- Default 15-30s: one beat, one punchline, no filler.
-- 45-55s only for story or emotional arcs (the 54s outlier hit 165k vph; typical 46-60s is about 30k).
-- Under 15s works for a single gag (avg 24k).
+## Title templates (by vph)
+1. `{Inside lore} would be so proud 😂🔥` (149k)
+2. `{S} finds out what {someone} did to his {item} 😮` (56k)
+3. `{Absurd thing} is CRAZY 😭🙏` (50k, e.g. Sleeping with KFC)
+4. `That {kid/fan} will remember this FOREVER 🙌` (35k)
+5. `{S} tests {smart kid / challenger} 😮🔥` (33k)
+6. `{S} accidentally {absurd outcome} 😂` (13k)
+7. `{S} meets his {tallest fan / superfan} 😭` (12k, 14s clip)
+8. `She didn't believe it was really {S} 😂` (7.6k)
+9. `{S} vs {famous person} 😳` (6.5k)
 
-## Content angles that work now
-- Speed's IRL trip: strangers meeting him, food challenges, celebrity or legend meetups, fan reactions.
-- Wholesome fan moments (kids, tallest fan).
-- Streamer vs expert challenges.
-- Funny accidents and milestone near-misses.
-- Kai: reactions to gifts, his car and fans.
-- CaseOh: add more samples next week.
+## Content themes that work
+- Wholesome moments with kids or fans.
+- Absurd food or object bits (KFC).
+- Reveals of what others did to the streamer's stuff (a car).
+- Fan or stranger reactions to meeting the streamer.
+- Sports rivalry bits (Ronaldo vs Messi) and Speed lore (Jamal, China).
+- Milestone near-misses ("565 subs away from 16M").
 
-## Post windows (UTC / America/Asuncion, UTC-3)
-- 17:00-18:00 / 14:00-15:00 (high but outlier-driven)
-- 03:00 / 00:00
-- 00:00 / 21:00 (most consistent)
-- Avoid 04-07 UTC.
+## Timing (low confidence, n=1 per hour)
+- 17:00-20:00 UTC (14:00-17:00 Asuncion) first.
+- 13:00-15:00 UTC (10:00-12:00 Asuncion) second.
+- Kai Cenat: post within hours of the stream.
 
-## Watch list
-- #yourrage tag: 13 videos from 1 channel, unconfirmed.
-- Re-test the time windows once there is more data.
+## Streamer priority
+- Kai Cenat (promote to tracked), then CaseOh, then IShowSpeed (high competition, 6 clippers).
+- Watch: YourRage (#yourrage, one channel only).
