@@ -1,26 +1,28 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sample": 40,
-  "title_share": 0.052,
+  "title_share": 0.122,
   "title_tags": 1,
   "generic": [
     "#edit",
     "#jamal",
     "#kfc",
-    "#ronaldo"
+    "#shorts",
+    "#funny",
+    "#viral"
   ],
   "streamers": {
     "IShowSpeed": "#ishowspeed",
     "Kai Cenat": "#kaicenat"
   },
   "keywords": [
-    "edits",
-    "kai live",
     "funny",
     "gaming",
     "case",
+    "streamer",
     "horror",
     "horror gaming",
-    "jumpscare"
+    "jumpscare",
+    "scary"
   ]
 }

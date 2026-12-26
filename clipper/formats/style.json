@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sample": [
-    "YRGnfBES_yE",
-    "dhXsd9pW3Ag",
     "GitsEObsS8U",
-    "8alRUWa8NW4",
     "HuzG-B_YHbM",
+    "8alRUWa8NW4",
     "KFznJU5EJH4",
+    "N6Q21cP8-f0",
     "4_KopqtW-Ks",
-    "fci3-JbpNkU"
+    "HgjE1xT4zjo",
+    "HwJ3GktAxZg"
   ],
   "seen": 8,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF1493",
+    "highlight": "#FF2A2A",
     "outline": "#000000",
-    "words": 2,
+    "words": 3,
     "position": "middle",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF1493",
-      "#FF0000",
-      "#00FF00",
-      "#FFFF00"
+      "#FF2A2A",
+      "#FFEB3B",
+      "#7CFC00",
+      "#39FF14"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Most captions are bold uppercase with coloured emphasis words; a handful use white text on black boxes."
+  "notes": "Bold uppercase captions, white base with colored emphasis words; red, yellow, and green highlights; mostly centered."
 }

@@ -1,37 +1,49 @@
-# Format Library (updated 2026-12-25)
+# Format Library (updated 2026-12-26)
+Copy structure, not content. Metadata-informed; every clip is our own original edit.
 
-Rule: patterns come from stats metadata only. Never download or re-upload competitor videos. Cut from our own permitted sources.
+## Proven formats (by vph)
+1. **Absurd food/object bit** – a weird, escalating gag (KFC). Up to 60s. Peak 50k vph.
+2. **Challenge/test cold open** – "{S} tests {X}". Show the setup in the first 2s. 30-35s. ~37k vph.
+3. **Wholesome fan/kid moment** – emotional beat, no cutaway. 35s. ~30k vph.
+4. **"Accidentally" chaos** – the reveal lands in the first 3s, then the reaction. 17-60s. 10-18k vph.
+5. **Near-miss / tragic-funny** – a milestone missed by a hair. ~40s. ~6k vph.
+6. **Crowd vs. streamer** – "{N} kids humbled {S}". 20-30s. ~6k vph.
+7. **IRL/travel milestone** – China, Dagestan, etc. 33-46s. 5-20k vph.
 
-## Format
-- Vertical Short, 60s or less. Default to 30-60s story clips (setup, payoff, reaction). Use 15-30s for pure punchline moments.
-- Avoid more than 60s (164s clip: 8.7k vph).
-- The hook must land in the first 2s. Don't use a slow intro.
-- Title: short, sentence case, 1-2 ending emoji (😂😭🔥😮). Add a hashtag only when it's the streamer tag.
+## Hook templates
+- {S} accidentally {result} 😂
+- That {kid/fan} will remember this FOREVER ❤️‍🩹
+- {S} tests {person/thing} 😮🔥
+- Bro was {N} {units} away from {milestone}...💔
+- {N} kids humbled {S}'s {thing} 😂
+- Backups: Bro {absurd action} 😭 | She {does X} in front of {S} 😂 | Bro took all of {name}'s aura 🥶
 
-## Title templates (by vph)
-1. `{Inside lore} would be so proud 😂🔥` (149k)
-2. `{S} finds out what {someone} did to his {item} 😮` (56k)
-3. `{Absurd thing} is CRAZY 😭🙏` (50k, e.g. Sleeping with KFC)
-4. `That {kid/fan} will remember this FOREVER 🙌` (35k)
-5. `{S} tests {smart kid / challenger} 😮🔥` (33k)
-6. `{S} accidentally {absurd outcome} 😂` (13k)
-7. `{S} meets his {tallest fan / superfan} 😭` (12k, 14s clip)
-8. `She didn't believe it was really {S} 😂` (7.6k)
-9. `{S} vs {famous person} 😳` (6.5k)
+## Title rules
+- 3-8 words, 1-2 closing emojis (😭😂🔥💔🥶).
+- "Bro" or a pronoun instead of a name when the clip is self-explanatory.
+- Put the streamer name or a hashtag only if it fits naturally.
+- Proofread (a "Chistmas" typo is live on a top channel).
 
-## Content themes that work
-- Wholesome moments with kids or fans.
-- Absurd food or object bits (KFC).
-- Reveals of what others did to the streamer's stuff (a car).
-- Fan or stranger reactions to meeting the streamer.
-- Sports rivalry bits (Ronaldo vs Messi) and Speed lore (Jamal, China).
-- Milestone near-misses ("565 subs away from 16M").
+## Length
+- Target 31-60s. Use 46-60s for story or escalation clips.
+- 16-30s only for one-beat jokes.
+- Under 16s is not worth it.
 
-## Timing (low confidence, n=1 per hour)
-- 17:00-20:00 UTC (14:00-17:00 Asuncion) first.
-- 13:00-15:00 UTC (10:00-12:00 Asuncion) second.
-- Kai Cenat: post within hours of the stream.
+## Posting windows (UTC | Asuncion UTC-3)
+- 13-14 | 10-11
+- 18-20 | 15-17
+- 08-10 | 05-07 (secondary)
+- Avoid 12 UTC and 01-04 UTC.
 
-## Streamer priority
-- Kai Cenat (promote to tracked), then CaseOh, then IShowSpeed (high competition, 6 clippers).
-- Watch: YourRage (#yourrage, one channel only).
+## Sourcing priorities
+- Core: IShowSpeed (crowded, so use a fresh angle).
+- Test slot: CaseOh (strong, thin competition).
+- Trial: Kai Cenat (large audience, few clippers).
+
+## Tags to watch (weak signal)
+#yourrage, #backrooms, #kaicenatshorts, #aura, #67
+
+## Rules
+- Never download or re-upload competitor videos. Use trends for titles and formats only.
+- Reaction or payoff within the first 3s.
+- Re-check this library weekly. Drop formats that fall below 5k vph over 2 weeks.
