@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sample": [
     "GitsEObsS8U",
     "HuzG-B_YHbM",
     "8alRUWa8NW4",
     "KFznJU5EJH4",
     "N6Q21cP8-f0",
-    "4_KopqtW-Ks",
-    "HgjE1xT4zjo",
-    "HwJ3GktAxZg"
+    "HwJ3GktAxZg",
+    "e1TScMBebK0",
+    "4_KopqtW-Ks"
   ],
-  "seen": 8,
+  "seen": 6,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
@@ -23,11 +23,11 @@
     "highlight_on": true,
     "highlights": [
       "#FF2A2A",
-      "#FFEB3B",
-      "#7CFC00",
-      "#39FF14"
+      "#B6FF2A",
+      "#FFE600",
+      "#2AFF3A"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Bold uppercase captions, white base with colored emphasis words; red, yellow, and green highlights; mostly centered."
+  "notes": "Bold uppercase captions, white base with colored emphasis words, black outline; handle watermark lower center."
 }

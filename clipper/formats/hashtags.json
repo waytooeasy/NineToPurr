@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sample": 40,
-  "title_share": 0.122,
+  "title_share": 0.127,
   "title_tags": 1,
   "generic": [
     "#edit",
     "#jamal",
-    "#kfc",
     "#shorts",
-    "#funny",
-    "#viral"
+    "#funny"
   ],
   "streamers": {
     "IShowSpeed": "#ishowspeed",
@@ -18,11 +16,11 @@
   "keywords": [
     "funny",
     "gaming",
+    "edits",
     "case",
     "streamer",
     "horror",
     "horror gaming",
-    "jumpscare",
-    "scary"
+    "jumpscare"
   ]
 }
