@@ -1,43 +1,32 @@
-# Format Library (updated 2026-12-27)
+# Format Library (updated 2026-12-28)
+Metadata-derived formats only. Make original edits from our own clips. Never download or re-upload competitor videos.
 
-## Title rules
-- Short, under 60 characters. 1-2 emoji at the end (😭 😂 🔥 💀 🥶 ❤️‍🩹).
-- Open with "Bro ..." or a strong subject ("She", "That kid").
-- Hashtag #streamer is optional. It appeared on mid-tier clips, not the top ones.
-- Naming the streamer is optional. Curiosity and emotion can carry the title alone.
+## Title/hook formulas (ranked by recent vph)
+1. `{S} finds out what [group] did to his [object] 😮` (52k vph)
+2. `{S} tests [person/kid] 😮🔥` (42k)
+3. `{S} thought they were trolling him but... 😭` (33k)
+4. `[Streamer A] breaks the fourth wall on [Streamer B]! 😭💀` (28k, short clip)
+5. `{S} accidentally got [event] live on stream` (13k)
+6. `She really caught {S} off guard 😂` / `No way she does that in front of {S} 😂` (3-7k)
+7. `Never ask {S} about [topic] 🤫` (6k)
+8. `Bro should've stopped after round [N] 😂` (6.5k)
 
-## Hook templates (proven this week)
-1. {S} tests {smart kid / stranger / fan} 😮🔥 (43k vph)
-2. That {kid / fan} will remember this FOREVER 🙌❤️‍🩹 (25.6k vph)
-3. {S} accidentally {event} live on stream (16k vph)
-4. Never ask {S} about {topic} 🤫 (14k vph)
-5. No way she does that in front of {S} 😂 (4.4k vph)
+## Rules that work
+- Lowercase-casual voice with 1-2 emoji at the end (😭 😮 😂 💀 🔥).
+- The payoff or reaction starts within 3s. Open on the moment, not the intro.
+- Length: 15-35s for punchlines. 45-60s only if there is a story setup. 11-16s clips can work for quick reactions (Duke/Agent00 clips).
+- Use a name or a vivid noun (lambo, KFC, Jupiter) as the curiosity gap.
+- Seasonal: drop Christmas themes. Use New Year's.
 
-## Secondary patterns
-- Bro was {N} away from {milestone}...💔 (4.6k vph)
-- Bro should've stopped after round one 😂 (5.4k vph)
-- She watches {S} every night but forgot his name...😂 (3k vph)
-- Bro took all of {Name}'s aura 🥶 (2.9k vph)
-- {Name} went to {place} and came back stronger than {S}...🥶
-- Wholesome or holiday moments ("Bro got the BEST Christmas gift") worked at 16k vph. Reuse around seasonal events.
+## Post windows (UTC / Asuncion)
+- 11-13 UTC / 08-10
+- 16-20 UTC / 13-17
+- 03 UTC / 00
+- Low confidence, so keep testing.
 
-## Length
-- Default 31-45s (most reliable).
-- Go 46-60s for story or emotional payoff clips.
-- Avoid under 30s unless the punchline is instant.
-- Avoid over 60s for Shorts.
+## Streamer priority
+- Core: Kai Cenat, IShowSpeed, CaseOh.
+- Test: Agent00 and Duke Dennis (strong early). Jynxzi is a low-priority test.
 
-## Post windows (UTC / Asuncion, low confidence)
-- 13:00 / 10:00
-- 18:00-20:00 / 15:00-17:00
-- 10:00-11:00 / 07:00-08:00
-- Avoid 21:00 UTC / 18:00 Asuncion.
-
-## Streamer priorities
-1. CaseOh: low competition, high vph. Test 30-50s cuts. Backrooms is a rising tag.
-2. IShowSpeed: crowded, so use unique angles (kid, fan, or girl reactions; milestones; funny rule-break moments).
-3. Test only: Quin69. Watch only: Kai Cenat.
-
-## Rules
-- Competitor channels are for metadata and pattern research only.
-- Use only footage we are cleared to use.
+## Watch list
+- Tags `ray` and `kevinhart` (single channel, weak).

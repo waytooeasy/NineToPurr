@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sample": [
+    "dhXsd9pW3Ag",
     "GitsEObsS8U",
     "HuzG-B_YHbM",
-    "8alRUWa8NW4",
-    "KFznJU5EJH4",
+    "v1l5n51wlaQ",
+    "J6IGEzEKuXg",
+    "PSdQQ4U9ggc",
     "N6Q21cP8-f0",
-    "HwJ3GktAxZg",
-    "e1TScMBebK0",
-    "4_KopqtW-Ks"
+    "HwJ3GktAxZg"
   ],
-  "seen": 6,
+  "seen": 8,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF2A2A",
+    "highlight": "#FF0000",
     "outline": "#000000",
     "words": 3,
     "position": "middle",
@@ -22,12 +22,11 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF2A2A",
-      "#B6FF2A",
-      "#FFE600",
-      "#2AFF3A"
+      "#FF0000",
+      "#FFFF00",
+      "#00FF00"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Bold uppercase captions, white base with colored emphasis words, black outline; handle watermark lower center."
+  "notes": "Vertical shorts with bold uppercase burned-in captions; emphasis colors red, yellow, and green rotate across clips."
 }
