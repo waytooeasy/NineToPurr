@@ -1,32 +1,36 @@
-# Format Library (updated 2026-12-28)
-Metadata-derived formats only. Make original edits from our own clips. Never download or re-upload competitor videos.
+# Format Library (updated 2026-12-29)
+These are hypotheses from a small sample, so re-check weekly.
 
-## Title/hook formulas (ranked by recent vph)
-1. `{S} finds out what [group] did to his [object] 😮` (52k vph)
-2. `{S} tests [person/kid] 😮🔥` (42k)
-3. `{S} thought they were trolling him but... 😭` (33k)
-4. `[Streamer A] breaks the fourth wall on [Streamer B]! 😭💀` (28k, short clip)
-5. `{S} accidentally got [event] live on stream` (13k)
-6. `She really caught {S} off guard 😂` / `No way she does that in front of {S} 😂` (3-7k)
-7. `Never ask {S} about [topic] 🤫` (6k)
-8. `Bro should've stopped after round [N] 😂` (6.5k)
+## Defaults
+- Length: 45-60s (best avg vph). 31-45s is OK for punchy gags. Avoid >60s unless it is a full story.
+- Title: short, conversational, 1-2 emojis at the end (😭 💀 😂 ❤️‍🩹 🔥). Optional #streamer tag at the end.
+- Hook: the first 2s must show the reaction or the setup. Keep the payoff late so viewers stay.
+- Post slots (UTC / Asuncion): 16:00 / 13:00, 13:00 / 10:00, 20:00 / 17:00.
 
-## Rules that work
-- Lowercase-casual voice with 1-2 emoji at the end (😭 😮 😂 💀 🔥).
-- The payoff or reaction starts within 3s. Open on the moment, not the intro.
-- Length: 15-35s for punchlines. 45-60s only if there is a story setup. 11-16s clips can work for quick reactions (Duke/Agent00 clips).
-- Use a name or a vivid noun (lambo, KFC, Jupiter) as the curiosity gap.
-- Seasonal: drop Christmas themes. Use New Year's.
+## Title templates
+- `{S} thought they were trolling him but... 😭❤️` (twist reveal, top performer)
+- `{S} might actually lose💀` (stakes)
+- `Never ask {S} about {topic}🤫` (curiosity)
+- `She really caught {S} off guard 😂` (reaction)
+- `His dad deserves the world for this ❤️‍🩹` (wholesome)
+- `{S} is too famous to find real love 💔` (relatable drama)
+- `Bro should've stopped after {round/moment} 😂` (regret)
+- `{S} tests {person} 😮🔥` (challenge or quiz)
+- `What was {S}'s {person} doing?` (mystery question)
 
-## Post windows (UTC / Asuncion)
-- 11-13 UTC / 08-10
-- 16-20 UTC / 13-17
-- 03 UTC / 00
-- Low confidence, so keep testing.
+## Content angles that work
+- Misread or troll moments with a heartfelt turn
+- Family and fan wholesome moments
+- Holiday and seasonal moments (Christmas, food gags)
+- Girl or chat interactions that catch the streamer off guard
+- Games or quizzes with a visible winner or loser
 
 ## Streamer priority
-- Core: Kai Cenat, IShowSpeed, CaseOh.
-- Test: Agent00 and Duke Dennis (strong early). Jynxzi is a low-priority test.
+1. IShowSpeed (highest volume, crowded)
+2. CaseOh (high views per clipper, low competition)
+3. Kai Cenat (test, supply gap)
+4. Watch: stableronaldo
 
-## Watch list
-- Tags `ray` and `kevinhart` (single channel, weak).
+## Rules
+- Use our own edits from the source stream.
+- Never download or re-upload competitor videos. Use their metadata for ideas only.
