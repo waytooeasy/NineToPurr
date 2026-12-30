@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sample": 40,
-  "title_share": 0.013,
+  "title_share": 0.015,
   "title_tags": 1,
   "generic": [
     "#edit",
-    "#challenge",
-    "#shorts",
     "#wholesome",
     "#jamal",
-    "#fan"
+    "#fan",
+    "#challenge",
+    "#shorts"
   ],
   "streamers": {
     "IShowSpeed": "#ishowspeed",
@@ -19,10 +19,10 @@
     "edits",
     "funny",
     "gaming",
+    "kai live",
     "case",
-    "streamer",
-    "scary",
     "horror",
-    "horror gaming"
+    "horror gaming",
+    "jumpscare"
   ]
 }

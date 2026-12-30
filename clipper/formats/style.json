@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sample": [
     "v1l5n51wlaQ",
     "GitsEObsS8U",
-    "HuzG-B_YHbM",
-    "_SNEktNeRU0",
+    "hwHXzw4L9Xc",
+    "dhXsd9pW3Ag",
     "fEOCc5Hm9ws",
-    "N6Q21cP8-f0",
+    "_SNEktNeRU0",
     "HwJ3GktAxZg",
-    "FRURHGdITKc"
+    "ebo2VCvTcSQ"
   ],
-  "seen": 8,
+  "seen": 9,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#E8212B",
+    "highlight": "#FF2020",
     "outline": "#000000",
     "words": 3,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#E8212B",
-      "#FFE600",
-      "#39FF14",
-      "#00E5FF"
+      "#FF2020",
+      "#00FF40",
+      "#00E5FF",
+      "#FFD700"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Vertical 9:16 clips; captions bold uppercase, emphasis words in red, yellow, green, or cyan; a few use title case."
+  "notes": "Bold uppercase captions with colored emphasis words, mostly mid-frame; 'FAILED' and 'SH*T' appear as stacked/centered punch text."
 }
