@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sample": [
     "v1l5n51wlaQ",
     "GitsEObsS8U",
     "hwHXzw4L9Xc",
-    "dhXsd9pW3Ag",
+    "F8IXOc0lquA",
     "fEOCc5Hm9ws",
     "_SNEktNeRU0",
     "HwJ3GktAxZg",
-    "ebo2VCvTcSQ"
+    "IWQ9I4btSAU"
   ],
-  "seen": 9,
+  "seen": 7,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF2020",
+    "highlight": "#FF2A2A",
     "outline": "#000000",
-    "words": 3,
+    "words": 2,
     "position": "middle",
     "font": "geometric",
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF2020",
-      "#00FF40",
+      "#FF2A2A",
+      "#39FF14",
       "#00E5FF",
       "#FFD700"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Bold uppercase captions with colored emphasis words, mostly mid-frame; 'FAILED' and 'SH*T' appear as stacked/centered punch text."
+  "notes": "Bold uppercase captions with colored emphasis words; watermark handles appear separately at bottom."
 }

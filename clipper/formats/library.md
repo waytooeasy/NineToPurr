@@ -1,32 +1,37 @@
-# Format Library (updated 2026-12-30)
+# Format Library (updated 2026-12-31)
 
-## Title hooks (copy the structure with our own clips)
-- **Twist:** `{S} thought they were trolling him but... 😭` (best, 187k vph)
-- **Redemption:** `{S} gave him real {thing} after he got scammed ❤️‍🩹` (46k vph)
-- **Reveal:** `{S} finds out what {who} did to his {item} 😮` (41k vph)
-- **Sympathy:** `{S} is too famous to {relatable thing} 💔` (26k vph)
-- **Stakes:** `{S} might actually lose 💀` (5k vph)
-- **Forbidden topic:** `Never ask {S} about {topic} 🤫` (3k vph)
-- **Surprise:** `She really caught {S} off guard 😂` (3.6k vph)
-- **Absurd hook:** `Sleeping with {thing} is crazy 😭🙏` (50k vph, no streamer name)
+## Rules
+- Metadata is inspiration only. Never download or re-upload competitor videos; cut from the streamer's own source.
+- Length: aim for 46-60s with a clear setup and payoff. 27-45s also works. Avoid 15s or less.
+- Titles: short, lowercase-casual, 1-2 emotion emoji at the end (😭 ❤️‍🩹 💔 😂 💀).
+- Open on the tension or the twist. Never open on dead air.
 
-## Style rules
-- Lowercase or casual voice with 1-2 emojis at the end. Favored: 😭 💀 ❤️‍🩹 😮 💔.
-- Use "Bro" or "He" to keep the setup vague. Keep the payoff out of the title.
-- Put the streamer name in the title when it is {S}. Hashtag #{S} only as a minor extra.
+## Hook templates (ranked by evidence)
+1. `{S} thought they were trolling him but... 😭❤️` (top outlier, 180k vph)
+2. `{S} gave him {thing} after he got scammed ❤️‍🩹` (wholesome redemption, 19k vph)
+3. `{S} is too famous to find real love 💔` (15k vph)
+4. `She was definitely vibing with {S} 😂` / `She really caught {S} off guard 😂` (girl-interaction clips)
+5. `Was {S} in the wrong here?` (debate; CaseOh)
+6. `{S} might actually lose 💀` (stakes, about 30s)
+7. `Never ask {S} about {topic} 🤫` (taboo and curiosity, about 32s)
 
-## Length
-- Target 30-60s with a setup, escalation, and payoff. 46-60s is best.
-- Avoid 15s or less (weak). Avoid over 60s unless it is a full story.
+## Content types that work
+- Wholesome gifts and redemption stories.
+- Romance, girl, or rejection moments.
+- Prank or troll backfires.
+- Debate and moral-judgment moments (CaseOh).
+- Holiday or seasonal gifts (use now, then drop in January).
 
-## Timing (UTC / Asuncion UTC-3)
-- Test 16:00-17:00 UTC (13:00-14:00).
-- Also test 20:00 UTC (17:00), 07:00 UTC (04:00), and 03:00 UTC (00:00).
-- Avoid 19-23 UTC and 12-14 UTC until we have more data.
+## Timing (UTC / America/Asuncion, UTC-3)
+- Best: 16:00 / 13:00, then 20:00 / 17:00.
+- Test: 07:00 / 04:00 and 00:00 / 21:00.
+- Steady: 13:00 / 10:00.
+- Avoid: 14:00 and 21:00 UTC.
 
 ## Streamer priority
-1. IShowSpeed 2. CaseOh (test slot) 3. Kai Cenat (longer story moments only)
+- IShowSpeed is core. CaseOh is second. Kai Cenat is low priority and needs 20s+ clips.
+- Test: stableronaldo, Tfue, Ludwig.
 
-## Retire / de-prioritize
-- Christmas and gift-opening clips (the season is over).
-- Short 8-12s reaction clips.
+## Retire / avoid
+- Clips of 15s or less (avg 1.7k vph).
+- Plain "{S} gifts {S2} {item}" titles with no story (1.5-1.7k vph).
