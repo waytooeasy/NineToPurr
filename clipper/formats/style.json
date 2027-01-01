@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sample": [
-    "v1l5n51wlaQ",
-    "GitsEObsS8U",
-    "hwHXzw4L9Xc",
+    "OGMijT7Okko",
     "F8IXOc0lquA",
-    "fEOCc5Hm9ws",
+    "v1l5n51wlaQ",
+    "eK29tiOrwgg",
     "_SNEktNeRU0",
-    "HwJ3GktAxZg",
-    "IWQ9I4btSAU"
+    "hwHXzw4L9Xc",
+    "fEOCc5Hm9ws",
+    "HwJ3GktAxZg"
   ],
-  "seen": 7,
+  "seen": 10,
   "caption": {
     "case": "upper",
     "fill": "#FFFFFF",
-    "highlight": "#FF2A2A",
+    "highlight": "#FFD700",
     "outline": "#000000",
     "words": 2,
     "position": "middle",
@@ -22,12 +22,12 @@
     "header": "none",
     "highlight_on": true,
     "highlights": [
-      "#FF2A2A",
+      "#FFD700",
+      "#FF3FD8",
       "#39FF14",
-      "#00E5FF",
-      "#FFD700"
+      "#00E5FF"
     ]
   },
   "layout": "fullbleed",
-  "notes": "Bold uppercase captions with colored emphasis words; watermark handles appear separately at bottom."
+  "notes": "Vertical fullbleed shorts with bold colored captions and channel watermark handles at bottom."
 }

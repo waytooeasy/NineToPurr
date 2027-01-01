@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sample": 40,
-  "title_share": 0.011,
+  "title_share": 0.013,
   "title_tags": 1,
   "generic": [
     "#edit",
     "#wholesome",
-    "#jamal",
-    "#fan",
-    "#challenge",
-    "#shorts"
+    "#fan"
   ],
   "streamers": {
     "IShowSpeed": "#ishowspeed",
@@ -20,8 +17,8 @@
     "funny",
     "gaming",
     "case",
-    "scary",
     "streamer",
+    "scary",
     "horror",
     "horror gaming"
   ]
